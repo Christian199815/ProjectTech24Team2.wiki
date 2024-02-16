@@ -15,3 +15,6 @@ Functionaliteit: _Wanneer ik vast loop bij een onderdeel van mijn code, wil ik g
 - De matching site moet de gebruiker in staat stellen om te kunnen filteren op keywords.
 - De matching site moet ervoor zorgen dat de gebruiker een oplossing vind voor zijn probleem.
 
+[<- Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)
+[Ga naar Lofi Frames ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
+
