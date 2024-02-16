@@ -17,5 +17,5 @@ Functionaliteit: _Wanneer ik vast loop bij een onderdeel van mijn code, wil ik g
 
 [<- Ga naar Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)
 &nbsp;
-[Ga naar Lofi Frames ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
+[Ga naar Lofi Wire-Frames ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
 
