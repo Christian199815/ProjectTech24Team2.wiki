@@ -1,4 +1,4 @@
-``Nadat we onze gebruikers hebben bestudeerd en geïnterviewd, hebben we de volgende gebruikerseisen geïdentificeerd.
+Nadat we onze gebruikers hebben bestudeerd en geïnterviewd, hebben we de volgende gebruikerseisen geïdentificeerd.
 
 Functionaliteit: Wanneer ik de webpagina voor de eerste keer bezoek, wil ik een account kunnen aanmaken, zodat ik een gepersonaliseerde profiel heb._
 
