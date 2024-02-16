@@ -1,2 +1,2 @@
-[insert image]
+[insert image] <br>
 _onderschrift wireframes_
