@@ -6,4 +6,4 @@ When___ I want ____ So i can ___
 4. Wanneer ik vast loop bij een onderdeel van mijn code, wil ik graag voorbeeld projecten van andere kunnen inzien zodat ik tot een oplossing kan komen.
 5. --- kom ik later op ---
 
-Uit deze Job Stories hebben wij de functionaliteit van 4. verder uitgewerkt door een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
+Uit deze Job Stories hebben wij de functionaliteit van 4. verder uitgewerkt door hiervoor een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
