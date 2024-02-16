@@ -11,7 +11,7 @@ _elke programmeur loopt wel eens tegen het probleem wat moet ik maken, of hoe ma
 <br>
 [Doelgroep](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep) <br>
 [Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)<br>
-[Requirement list] (https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)
+[Requirement-list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)
 
 
 
