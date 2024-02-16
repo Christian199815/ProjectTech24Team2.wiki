@@ -8,3 +8,7 @@ When___ I want ____ So i can ___
 5. --- kom ik later op ---
 
 Uit deze Job Stories hebben wij de belangerijkste functionaliteiten verder uitgewerkt door steeds een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
+
+[<- Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)
+&nbsp;
+[Ga naar Lofi Frames ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
