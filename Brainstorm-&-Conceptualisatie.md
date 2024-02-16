@@ -20,4 +20,4 @@ _Een website voor programmeurs die ondersteuning biedt bij het beginnen van een 
 
 Wie hier baat bij hebben kun je lezen op de volgende pagina   
 
-[Ga naar de Doelgroep pagina](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
+[Ga naar Doelgroep ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
