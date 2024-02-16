@@ -3,7 +3,7 @@ Onze doelgroep bestaat uit alle type codeurs die er zijn, we houden geen rekenin
 
 Van de doelgroep wordt verwacht dat ze goed over weg kunnen met digitale apparaten en systemen. Hierop zal het design niet te ingewikkeld eruit hoeven te zien. De functionaliteit is belangrijker dan de esthetiek.
 
- [<- Ga naar Brainstorm & Conceptualisatie](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
+ [<- Ga naar Brainstorm & Conceptualisatie](https://github.com/Christian199815/ProjectTech24Team2/wiki/Brainstorm-&-Conceptualisatie)
 &nbsp;
-[Ga naar Jobstories ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)
+[Ga naar Jobstories ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)
 
