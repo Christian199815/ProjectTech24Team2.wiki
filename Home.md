@@ -8,6 +8,7 @@ _elke programmeur loopt wel eens tegen het probleem wat moet ik maken, of hoe ma
 ## Inhoudsopgave
 
 [Brainstorm & Conceptualisatie](https://github.com/Christian199815/ProjectTech24Team2/wiki/Brainstorm-&-Conceptualisatie)
+<br>
 [Doelgroep](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
 
 
