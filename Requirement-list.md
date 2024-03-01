@@ -14,7 +14,7 @@
 
 <h3><strong>Functionaliteit: Wanneer ik vast loop bij een onderdeel van mijn code, wil ik graag voorbeeld projecten van andere kunnen inzien zodat ik tot een oplossing kan komen.</strong></h3>
 
-<h4>Gebruikerseisen:</h3>
+<h4>Gebruikerseisen:</h4>
 <ul> 
 <li>De matching site moet de gebruiker in staat stellen om te kunnen filteren op genres.</li>
 <li>De matching site moet de gebruiker in staat stellen om te kunnen filteren op relevantie/populariteit.</li>
