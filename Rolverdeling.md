@@ -1,3 +1,23 @@
 <h2>Frontend</h2>
 <hr>
+<h3>Kim</h3>
+<ul>
+<li></li>
+</ul>
+<hr>
+<h3>David</h3>
+<ul>
+<li></li>
+</ul>
+<hr>
 <h2>Backend</h2>
+<hr>
+<h3>Tom</h3>
+<ul>
+<li>Huilon</li>
+</ul>
+<hr>
+<h3>Chris</h3>
+<ul>
+<li>Account setup</li>
+</ul>
