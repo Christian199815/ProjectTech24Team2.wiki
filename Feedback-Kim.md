@@ -12,22 +12,18 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 ## competentie verbeelden en conceptualiseren
 ### week 5
 * <p>moodboards</p>
-
+* <p>Figma lo-fi & hi-fi</p>
 <img width="661" alt="Scherm­afbeelding 2024-03-08 om 12 01 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/72e9f5c1-4f2b-4a73-9d90-271b4bdfb40f">
 <img width="702" alt="Scherm­afbeelding 2024-03-08 om 12 01 02" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/dfa822cc-b4d4-4f37-a9a5-97fc1198bf43">
 <img width="683" alt="Scherm­afbeelding 2024-03-08 om 12 00 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8f0ce73a-9577-42ae-8397-23ed93569d27">
 <img width="346" alt="Scherm­afbeelding 2024-03-08 om 12 00 44" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8ce82ddc-d955-4f43-8c93-ae103a66fa80">
 
-* <p>Figma lo-fi & hi-fi</p>
-## compotentie prototypen en uitwerken
+## competentie prototypen en uitwerken
 
 ## competentie evalueren
-
+### feedback ontvangen
 
 ### feedback vragen
 * <p> Komen er nog lessen gericht op Front-end?</p>
 * <p> Is het handiger om eerst de content erin te zetten en dan de styling te doen? Of meteen de code te stylen met css?</p>
 * <p> Ik zou het fijn vinden als iemand mijn code zou bekijken na het schrijven, zodat ik bewuster wordt van hoe ik misschien mijn code efficiënter kan schrijven.</p>
-
-
-### feedback ontvangen
