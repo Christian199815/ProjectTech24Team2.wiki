@@ -5,10 +5,10 @@ Ik heb onderzocht hoe ik de API van The movie Database kan gebruiken om informat
 
 Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik heb de connectie kunnen leggen. Ik moet alleen nog even uitzoeken hoe het precies werkt met het loggen naar de DB.
 
-_process_
-janken :')
-We hebben 2 oplossingen gevonden, eentje is een omweg, dus deze gebruiken we niet.
-Achteraf beter naar het voorbeeld kijken X Berry
+_process_<br>
+janken :')<br>
+We hebben 2 oplossingen gevonden, eentje is een omweg, dus deze gebruiken we niet.<br>
+Achteraf beter naar het voorbeeld kijken -x Berry
 
 ### Feedback vragen
 
