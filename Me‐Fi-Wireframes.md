@@ -1,26 +1,46 @@
 <h2>Sign Up</h2>
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406" alt="image of our brainstorm session" width="417" />
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406" alt="image of our brainstorm session" width="50%" />
 <p>Waar het email adres, wachtwoord en de geboorte datum opgeslagen worden</p>
 
 <hr class:solid>
 
 <h2>Sign In</h2>
-![Sign in](https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d1e94668-0292-445c-8481-9c52304c6267)
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d1e94668-0292-445c-8481-9c52304c6267" alt="image of our brainstorm session" width="50%" />
 <p>Om toegang te krijgen tot de communities</p>
 
 <hr class:solid>
 
 <h2>Account page: Versie 1</h2>
-![Account page](https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/cf0a59cb-308e-4d43-8aaf-3f117e24172d)
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/cf0a59cb-308e-4d43-8aaf-3f117e24172d" alt="image of our brainstorm session" width="50%" />
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
 <h2>Account page: Versie 2</h2>
-![Account page (1)](https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d73573a6-ab0f-44f6-8f88-a2b241341c9d)
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d73573a6-ab0f-44f6-8f88-a2b241341c9d" alt="image of our brainstorm session" width="50%" />
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
 <hr class:solid>
 
+<h2>Overview: Niet Ingelogd</h2>
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/251917e1-ed95-49ba-b154-8da3ed7c4c1a" alt="image of our brainstorm session" width="50%" />
+<p>Dit is de hoofdpagina waarop alle films, acteurs en regisseurs te vinden zijn.</p>
 
+<h2>Overview: Ingelogd</h2>
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/6d73b1b8-8425-4e4a-8f15-abfd1627bd93" alt="image of our brainstorm session" width="50%" />
+<p>Nu dat de gebruiker ingelogd is, is nu ook te zien .</p>
+
+<h2>Overview: Horizontale Scroll velden</h2>
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/06effb2f-9c72-44dd-88a4-0dcf48465b6a" alt="image of our brainstorm session" width="50%" />
+<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
+
+<hr class:solid>
+
+<h2>Product: Actor/Director</h2>
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/15315561-239e-417d-a5ed-cc331fed313c" alt="image of our brainstorm session" width="50%" />
+<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
+ 
+<h2>Product: Movie</h2>
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4e4430d2-cfae-4ecc-8060-15d45ce3ecf1" alt="image of our brainstorm session" width="50%" />
+<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
 
 
