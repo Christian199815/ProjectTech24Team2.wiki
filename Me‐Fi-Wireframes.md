@@ -1,5 +1,5 @@
 <h2>Sign Up</h2>
-![Sign up](https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406)
+<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406" alt="image of our brainstorm session" width="417" />
 <p>Waar het email adres, wachtwoord en de geboorte datum opgeslagen worden</p>
 
 <hr class:solid>
