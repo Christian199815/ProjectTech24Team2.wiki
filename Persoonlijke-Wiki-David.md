@@ -1,0 +1,23 @@
+# Persoonlijke Wiki David
+
+## Product - Movie Lounge.
+Wij hebben gekozen voor een matching pagina die op basis van movie-related elementen mensen aan elkaar matched. Toen ons concept stond, zijn Kim & ik begonnen met het designen van wire-frames. 
+
+<img width="598" alt="Screenshot 2024-03-08 at 11 59 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/1ec96103-360e-4fb5-a167-92a43ac1a3fa">
+
+Hiervoor heb ik inspiratie opgedaan uit andere designs van bestaande film websites.
+
+<img width="863" alt="Screenshot 2024-03-08 at 12 00 16" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/4bcf0649-cf29-4585-8eb5-abca387296c2">
+
+Nadat de wire-frames klaar waren was het tijd om de kleur-stijl te bepalen, hiervoor hebben wij een moodboard gemaakt met designs en kleuren die wij gaaf vonden. Uiteindelijk, hebben wij gekozen voor een blauw rood thema. 
+
+<img width="961" alt="Screenshot 2024-03-08 at 12 00 28" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/4fc2e987-34ef-4aee-8780-27e09e73f154">
+
+Vervolgens hebben wij de wire-frames vertaald naar high-fidelity design. 
+
+<img width="638" alt="Screenshot 2024-03-08 at 12 00 48" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/a74af443-2158-4fb3-8245-04c44d8fee0d">
+
+Nu de design klaar waren was het tijd om deze na te bouwen met code. Daar zijn wij nu mee bezig. Inmiddels is de 'Sign in' pagina visueel klaar, en ik heb ik begin gemaakt aan het maken van de header.
+
+<img width="1512" alt="Screenshot 2024-03-08 at 12 04 47" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/777664d4-b2d4-4c97-9722-5af2830a409f">
+
