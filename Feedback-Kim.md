@@ -10,7 +10,17 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
 
 ## competentie verbeelden en conceptualiseren
+### week 5
+* <p>moodboards</p>
+
+<img width="661" alt="Scherm­afbeelding 2024-03-08 om 12 01 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/72e9f5c1-4f2b-4a73-9d90-271b4bdfb40f">
+<img width="702" alt="Scherm­afbeelding 2024-03-08 om 12 01 02" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/dfa822cc-b4d4-4f37-a9a5-97fc1198bf43">
+<img width="683" alt="Scherm­afbeelding 2024-03-08 om 12 00 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8f0ce73a-9577-42ae-8397-23ed93569d27">
+<img width="346" alt="Scherm­afbeelding 2024-03-08 om 12 00 44" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8ce82ddc-d955-4f43-8c93-ae103a66fa80">
+
+* <p>Figma lo-fi & hi-fi</p>
 ## compotentie prototypen en uitwerken
+
 ## competentie evalueren
 
 
