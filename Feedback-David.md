@@ -21,3 +21,5 @@ Nu de design klaar waren was het tijd om deze na te bouwen met code. Daar zijn w
 
 <img width="1512" alt="Screenshot 2024-03-08 at 12 04 47" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/777664d4-b2d4-4c97-9722-5af2830a409f">
 
+Ik heb me deze week verdiept in de onderwerpen tech en visual. 
+
