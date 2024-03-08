@@ -1,4 +1,6 @@
+<details open>
 ## Week 4 (4-8 maart)
+<details
 
 ### Product (wat heb je onderzocht)
 Ik heb onderzocht hoe ik de API van The movie Database kan gebruiken om informatie over films en acteurs kan getten en kan weergeven op de pagina.
