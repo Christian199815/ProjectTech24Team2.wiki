@@ -22,7 +22,6 @@
 </ul>
 
 
-[<- Ga naar Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)
-&nbsp;
-[Ga naar Lofi Wire-Frames ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
 
