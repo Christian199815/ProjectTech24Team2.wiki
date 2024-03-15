@@ -2,12 +2,15 @@
 <hr>
 <h3>Kim</h3>
 <ul>
-<li>Hele mooi Wireframes maken</li>
+<li>Sign up Page</li>
+<li>Account page</li>
+<li>Overview page</li>
 </ul>
 <hr>
 <h3>David</h3>
 <ul>
-<li>Hele mooi Wireframes maken</li>
+<li>Sign in page</li>
+<li>Actor page</li>
 </ul>
 <hr>
 <h2>Backend</h2>
