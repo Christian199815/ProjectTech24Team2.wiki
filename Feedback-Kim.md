@@ -31,3 +31,13 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
+
+### week 6 
+<p>In deze week heb ik met mijn groepje de feedback verwerkt.</p>
+<ul>
+<li> Onze persoonlijke devs gemerched</li>
+<li> Nieuwe branches aanmaken </li>
+<li> Ik heb ook gewerkt aan de Sign up page. Ik ben er bijna klaar mee zodat ik verder kan gaan werken aan mijn andere taken. </li>
+</ul>
+
+
