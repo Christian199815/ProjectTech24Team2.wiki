@@ -22,5 +22,6 @@ Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
 </details>
 
 
-
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
 
