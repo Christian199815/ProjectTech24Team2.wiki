@@ -23,3 +23,5 @@ Nu de design klaar waren was het tijd om deze na te bouwen met code. Daar zijn w
 
 Ik heb me deze week verdiept in de onderwerpen tech en visual. 
 
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
