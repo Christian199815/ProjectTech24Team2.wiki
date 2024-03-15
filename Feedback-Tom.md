@@ -43,6 +43,8 @@ Tijdens het uitleggen van de de code hebben chris en ik samen de code gemaakt. H
 ### Hulpvragen
 Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit nog heel lastig, maar ben heel blij dat hij mij hier mee heeft geholpen, ik denk dat ik nu zelf ook dingen kan maken.
 
+</details>
+
 
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
