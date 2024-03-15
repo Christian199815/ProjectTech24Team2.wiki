@@ -22,6 +22,28 @@ Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
 </details>
 
 
+
+
+# Week 5 (11-15 maart)
+<details open>
+ <summary>Product</summary>
+<h2>Product (wat heb je onderzocht)</h2>
+
+Wij(chris en ik) zijn bezig geweest met het koppelen van de acteurs en fe profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel.
+
+
+_process_<br>
+Tijdens het uitleggen van de de code hebben chris en ik samen de code gemaakt. Helaas werkt het nog niet, maar we gaan het zo snel mogelijk fixen. Als dit werkt, kan ik zelf goed aan de slag.
+
+
+### Feedback vragen
+
+
+
+### Hulpvragen
+Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit nog heel lastig, maar ben heel blij dat hij mij hier mee heeft geholpen, ik denk dat ik nu zelf ook dingen kan maken.
+
+
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
 
