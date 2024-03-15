@@ -18,4 +18,4 @@ Om rond het thema van films een matching website te maken is het volgende ons id
 
 Wie hier baat bij hebben kun je lezen op de volgende pagina   
 
-[Ga naar Doelgroep ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
