@@ -16,6 +16,4 @@ When___ I want ____ So i can ___
 
 Uit deze Job Stories hebben wij de belangerijkste functionaliteiten verder uitgewerkt door steeds een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
 
-[<- Ga naar Doelgroep](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep)
-&nbsp;
-[Ga naar Requirement list ->](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
