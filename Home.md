@@ -1,18 +1,20 @@
 Project Tech Team 2
 
-# "The Programmers field guide"
+<h1>"Movie Lounge"</h1
+<h3><em>Maak nieuwe vrienden die net als jou houden van de beste films, acteurs en regiseurs</em></h3>
 
-_elke programmeur loopt wel eens tegen het probleem wat moet ik maken, of hoe maak ik dit_
-
-
-## Inhoudsopgave
-
-[Brainstorm & Conceptualisatie](https://github.com/Christian199815/ProjectTech24Team2/wiki/Brainstorm-&-Conceptualisatie)
-<br>
-[Doelgroep](https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep) <br>
-[Jobstories](https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories)<br>
-[Requirement-list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)<br>
-[Lo-fi Wireframes](https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes)
+<h2>Inhoudsopgave</h2>
+<ol>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Brainstorm-&-Conceptualisatie">Brainstorm & Conceptualisatie</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Doelgroep">Doelgroep</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Jobstories">Jobstories</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list">Requirement List</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes">Lo-Fi Wireframes</a></li>
+<li><a href="">Hi-Fi Wireframes</a></li>
+<li><a href=""></a></li>
+<li><a href="">Taakverdeling</a></li>
+<li><a href=""></a></li>
+</ol>
 
 
 
