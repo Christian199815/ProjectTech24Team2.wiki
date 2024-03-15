@@ -19,7 +19,10 @@
 <h3>Tom</h3>
 <ul>
 <li>Huilon</li>
-<li>TMDP API connect</li>
+<li>TMDB API connect</li>
+<li>TMDB info inladen</li>
+<li>Join Community</li>
+<li>Home page info vullen</li>
 </ul>
 <hr>
 <h3>Chris</h3>
