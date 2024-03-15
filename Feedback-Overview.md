@@ -3,8 +3,8 @@
 <ul>
 <li><a href="" style="list-style-type:none;">Team feedback</a></li>
 <hr>
-<li><a href="">Kim ...</a></li>
-<li><a href="">David Bijl</a></li>
-<li><a href="">Tom van Droffelaar</a></li>
-<li><a href="">Chris Donker</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Kim">Kim ...</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-David">David Bijl</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Tom">Tom van Droffelaar</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Chris">Chris Donker</a></li>
 </ul>
