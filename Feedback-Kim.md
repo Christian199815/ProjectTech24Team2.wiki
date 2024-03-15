@@ -1,5 +1,7 @@
-## competentie Oriënteren en begrijpen
+
 ### week 5
+competentie Oriënteren en begrijpen
+
 <p> Voor deze week ben ik samen met David in Figma de pages gaan opstellen. Eerst de lo-fi versie</p>
 <p>Voor ons idee zijn we naar inspiratie gaan zoeken en hebben we moodboard gemaakt. </p> 
 <p>David heeft op basis van de moodboard de styling verwerkt en een Hi-fi scherm gemaakt. Op basis van dit scherm gaan wij de andere schermen daar op afstemmen. </p>
@@ -10,8 +12,7 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
 
 ### week 6
-
-## competentie verbeelden en conceptualiseren
+competentie verbeelden en conceptualiseren
 
 ### week 5
 * <p>moodboards</p>
@@ -21,10 +22,9 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 <img width="683" alt="Scherm­afbeelding 2024-03-08 om 12 00 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8f0ce73a-9577-42ae-8397-23ed93569d27">
 <img width="346" alt="Scherm­afbeelding 2024-03-08 om 12 00 44" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8ce82ddc-d955-4f43-8c93-ae103a66fa80">
 
-## competentie prototypen en uitwerken
-
-## competentie evalueren
-### feedback ontvangen
+competentie prototypen en uitwerken
+competentie evalueren
+feedback ontvangen
 
 ### feedback vragen
 * <p> Komen er nog lessen gericht op Front-end?</p>
