@@ -11,7 +11,7 @@ Project Tech Team 2
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list">Requirement List</a></li>
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Lo%E2%80%90fi-Wireframes">Lo-Fi Wireframes</a></li>
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Me%E2%80%90Fi-Wireframes">Me-Fi Wireframes</a></li>
-<li><a href="">Hi-Fi Wireframes</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Hi%E2%80%90Fi-Wireframes">Hi-Fi Wireframes</a></li>
 <li><a href=""></a></li>
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Taakverdeling">Taakverdeling</a></li>
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Feedback Overview</a></li>
