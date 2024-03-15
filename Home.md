@@ -13,7 +13,7 @@ Project Tech Team 2
 <li><a href="">Hi-Fi Wireframes</a></li>
 <li><a href=""></a></li>
 <li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Taakverdeling">Taakverdeling</a></li>
-<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Feedback</a></li>
+<li><a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Feedback Overview</a></li>
 </ol>
 
 
