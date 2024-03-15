@@ -9,7 +9,10 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
 
+### week 6
+
 ## competentie verbeelden en conceptualiseren
+
 ### week 5
 * <p>moodboards</p>
 * <p>Figma lo-fi & hi-fi</p>
