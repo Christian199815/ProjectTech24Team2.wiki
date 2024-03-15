@@ -22,4 +22,10 @@
 <ul>
 <li>Account Sign up</li>
 <li>Account Log in</li>
+<li>Express Validator</li>
+<li>Express Sessions</li>
+<li>Mail Operations</li>
+<li>BCrypt Hashing/li>
+<li>Community Koppelen</li>
+
 </ul>
