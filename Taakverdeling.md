@@ -11,6 +11,7 @@
 <ul>
 <li>Sign in page</li>
 <li>Actor page</li>
+<li>Movie page</li>
 </ul>
 <hr>
 <h2>Backend</h2>
