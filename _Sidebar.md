@@ -1,4 +1,6 @@
 <p>PROJECT TECH:</p>
-<p>Front-end</p>
-<p>Back-end</p>
-<p>Persoonlijke reflecties per week</p>
+<ul>
+<li>Front-end</li>
+<li>Back-end</li>
+<li>Persoonlijke reflecties per week</li>
+</ul>
