@@ -44,3 +44,6 @@
 
 
 
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
+
