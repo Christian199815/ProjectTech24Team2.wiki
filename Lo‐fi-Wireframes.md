@@ -9,5 +9,5 @@
 <h3> Overview Pages </h3>
 
 
-
-[<- Ga naar Requirement list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list)
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
