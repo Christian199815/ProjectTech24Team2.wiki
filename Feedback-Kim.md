@@ -27,3 +27,7 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 * <p> Komen er nog lessen gericht op Front-end?</p>
 * <p> Is het handiger om eerst de content erin te zetten en dan de styling te doen? Of meteen de code te stylen met css?</p>
 * <p> Ik zou het fijn vinden als iemand mijn code zou bekijken na het schrijven, zodat ik bewuster wordt van hoe ik misschien mijn code efficiënter kan schrijven.</p>
+
+
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
