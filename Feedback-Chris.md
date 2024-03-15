@@ -33,3 +33,7 @@
 </ul>
 
 
+<hr>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
+
+
