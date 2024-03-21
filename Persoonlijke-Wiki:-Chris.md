@@ -111,7 +111,7 @@
 
 <li>
 <h4>Evalueren</h4>
-<p>Ik heb deze week tijdens de API opdracht van TMDB een stuk code geschreven wat werkt maar waar ik niet heel trots op ben omdat ik zeker was dat het schoner kon. Dus heb ik er samen met Tom en Berry naar gekeken en hebben we iets mooiers gebouwd</p>
+<p></p>
 </li>
 
 </ul>
@@ -121,7 +121,7 @@
 
 <li>
 <h4>Afbeeldingen toevoegen</h4>
-<p>Vorige week is de package van Multer voorbij gekomen. Maar deze week </p>
+<p>Vorige week is de package van Multer voorbij gekomen. Maar deze week ben ik samen met Berry gaan kijken hoe deze package werkt en wat we nodig hebben om deze package zo goed mogelijk aan de praat te kunnen krijgen. Het was in het begin een beetje een struggle, van delen die wel of niet aangezet moesten worden. Maar uit eindelijk zijn we er toch uit gekomen.</p>
 </li>
 
 </ul>
