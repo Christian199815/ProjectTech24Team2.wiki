@@ -21,7 +21,9 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 
 
 ### Week 3
-Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de frond-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
+Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
+
+In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. 
 
 Hoe het proces is verlopen:
 1. Het concept bedenken > Mindmap maken, lo-fi wireframes uitschetsen 
@@ -49,7 +51,10 @@ ch24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
 
 Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. 
 
+
 ### Week 4 
+Deze week  
+
 ### week 5
 competentie Oriënteren en begrijpen
 
