@@ -11,16 +11,16 @@ Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode
 
 ### Week 2 
 Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel hiermee dat ik in deze week heb geleerd waar ik rekening mee zou moeten houden als front-ender met back-enders. Het is belangrijk om te weten hoe deze twee samen werken en hoe je gebruik kunt maken van de server & API's. Deze week heb ik de competenties:
-* **"Begrijpen & Oriënteren**
-* **"Verbeelden & Conceptualiseren"**
+*` "Begrijpen & Oriënteren`
+* `"Verbeelden & Conceptualiseren"`
 
-Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het **verbeelden & conceptualiseren**, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
+Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het `verbeelden & conceptualiseren`, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
 
 <img width="1143" alt="Scherm­afbeelding 2024-03-22 om 10 27 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/48b7c9f3-438f-48ee-b61b-791b611763e9">
 
 
 ### Week 3
-Deze week stond vooral in het thema van de competentie: **"Verbeelden & conceptualiseren"**. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de frond-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
+Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de frond-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
 
 Hoe het proces is verlopen:
 1. Het concept bedenken > Mindmap maken, lo-fi wireframes uitschetsen 
