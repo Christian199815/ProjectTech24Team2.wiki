@@ -37,13 +37,13 @@ In trello hebben wij onze pages verdeeld.
 <img width="572" alt="Scherm­afbeelding 2024-03-22 om 10 38 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8b88eef5-af1c-4ff2-a806-05a2cd87c544">
 
 Dit zijn mijn uitgewerkte schermen:
-<img width="431" alt="Scherm­afbeelding 2024-03-22 om 10 33 57" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/3deebd60-2f0d-4a7c-b133-ee56b9175a2a">
-<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 33 52" src="https://github.com/Christian199815/ProjectTech24Team2
-<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 34 09" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c7916f0f-e56c-428b-ad6d-0d53bf1191b6">
-/assets/150820324/c7bb4912-ec14-4b7a-b93f-bee90b564915">
-<img width="300" alt="Scherm­afbeelding 2024-03-22 om 10 04 21" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/dfe7bfd9-f037-4296-9018-b1dfd542ccf6">
-<img width="598" alt="Scherm­afbeelding 2024-03-22 om 10 40 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0b29c48a-d0b0-4030-a243-3c19ab0be6c9">
 
+<img width="431" alt="Scherm­afbeelding 2024-03-22 om 10 33 57">
+<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 33 52" src="https://github.com/Christian199815/ProjectTech24Team2>
+
+<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 34 09">
+<img width="300" alt="Scherm­afbeelding 2024-03-22 om 10 04 21">
+<img width="598" alt="Scherm­afbeelding 2024-03-22 om 10 40 20">
 
 
 
