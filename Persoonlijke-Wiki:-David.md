@@ -3,7 +3,10 @@
 ## Product - Movie Lounge.
 Wij hebben gekozen voor een matching pagina die op basis van movie-related elementen mensen aan elkaar matched. Toen ons concept stond, zijn Kim & ik begonnen met het designen van wire-frames. 
 
+<div class="image-container">
 <img width="598" alt="Screenshot 2024-03-08 at 11 59 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/1ec96103-360e-4fb5-a167-92a43ac1a3fa">
+<img width="598" alt="Screenshot 2024-03-08 at 11 59 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/1ec96103-360e-4fb5-a167-92a43ac1a3fa">
+</div>
 
 Hiervoor heb ik inspiratie opgedaan uit andere designs van bestaande film websites.
 
@@ -33,3 +36,17 @@ Deze week heb ik gewerkt aan de competentie **Prototypen en uitwerken**. Ik heb 
 
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
+
+<style>
+  .image-container {
+    display: flex;
+    justify-content: space-between; /* To add space between images */
+gap: 1em;
+  }
+
+  .image-container img {
+    width: 50%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+</style>
