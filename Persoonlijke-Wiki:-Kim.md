@@ -34,16 +34,17 @@ Samen met mijn groepje zijn we onze ideeën gaan opschrijven.
 
 Na het bedenken, zijn David en ik in Figma de ideeën gaan uitwerken. 
 In trello hebben wij onze pages verdeeld. 
+
 <img width="572" alt="Scherm­afbeelding 2024-03-22 om 10 38 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8b88eef5-af1c-4ff2-a806-05a2cd87c544">
 
 Dit zijn mijn uitgewerkte schermen:
 
-<img width="431" alt="Scherm­afbeelding 2024-03-22 om 10 33 57">
-<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 33 52" src="https://github.com/Christian199815/ProjectTech24Team2>
+<img width="453" alt="Scherm­afbeelding 2024-03-22 om 10 43 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0df87f22-a8da-4e98-b5b4-e56892f8600d">
+<img width="454" alt="Scherm­afbeelding 2024-03-22 om 10 43 32" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5710de8b-cd81-4ceb-b62b-80493da7b3e0">
 
-<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 34 09">
-<img width="300" alt="Scherm­afbeelding 2024-03-22 om 10 04 21">
-<img width="598" alt="Scherm­afbeelding 2024-03-22 om 10 40 20">
+<img width="439" alt="Scherm­afbeelding 2024-03-22 om 10 43 42" src="https://github.com/Christian199815/ProjectTe
+<img width="578" alt="Scherm­afbeelding 2024-03-22 om 10 43 52" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c33a9415-479f-4e0a-b063-3358ce2b75eb">
+ch24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
 
 
 
