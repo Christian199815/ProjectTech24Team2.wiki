@@ -8,6 +8,7 @@ Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode
 
 <img width="471" alt="Scherm­afbeelding 2024-03-22 om 10 20 46" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/20168084-ea5b-4c9e-8120-e5666072dda9">
 
+
 ### Week 2 
 Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel hiermee dat ik in deze week heb geleerd waar ik rekening mee zou moeten houden als front-ender met back-enders. Het is belangrijk om te weten hoe deze twee samen werken en hoe je gebruik kunt maken van de server & API's. Deze week heb ik de competenties:
 * "Begrijpen & Oriënteren
