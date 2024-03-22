@@ -26,6 +26,8 @@ Hoe het proces is verlopen:
 1. Het concept bedenken > Mindmap maken, lo-fi wireframes uitschetsen 
 2. De doelgroep > Wie? Wat vinden zij interessant? 
 3. Conceptualiseren > lo-fi wireframes uitwerken en deze uitwerken in Figma
+
+
  
 
 ### Week 4 
