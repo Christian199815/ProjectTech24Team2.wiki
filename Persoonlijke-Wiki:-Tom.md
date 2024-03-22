@@ -1,6 +1,6 @@
 
 
-<details open>
+<details>
  <summary>Week 4 (4-8 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
@@ -25,7 +25,7 @@ Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
 
 
 
-<details open>
+<details>
  <summary>Week 5 (11-15 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
@@ -47,7 +47,7 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 
 
 
-<details open>
+<details>
 <summary>week 6 (18-22 maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -55,7 +55,7 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) Api. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs.</p>
 </li>
 
 <li>
@@ -65,7 +65,7 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>Samen met Chris heb ik een functie gemaakt dat met de huidige acteur opgeslagen wordt in onze database. Deze kan ik nu vervolgens loggen op de profiel pagina.</p>
 </li>
 
 <li>
@@ -90,7 +90,7 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 </details>
 
 
-<details open>
+<details>
 <summary>week 7 (25-28 maart)</summary>
 
 <h3>CMD Competenties</h3>
