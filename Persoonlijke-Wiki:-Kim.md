@@ -1,4 +1,7 @@
-
+### Week 1
+### Week 2 
+### Week 3
+### Week 4 
 ### week 5
 competentie Oriënteren en begrijpen
 
@@ -11,8 +14,14 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
 
-### week 6
+### Week 6
 competentie verbeelden en conceptualiseren
+
+### Week 7
+### Week 8 
+### Week 9 
+### Week 10
+
 
 ### week 5
 * <p>moodboards</p>
