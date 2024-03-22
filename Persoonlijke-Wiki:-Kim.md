@@ -4,6 +4,9 @@ In week 1 heb vooral mijn aandacht gelegd op de competentie "Oriënteren & begri
 
 Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode. Ook heb ik meer geleerd over het gebruik van de ReadME, Wiki & het gebruik van Licenses. Nadat deze onderwerpen in de les zijn besproken, ben ik deze gaan toevoegen aan mijn eigen Github Tech project. 
 
+<img width="1039" alt="Scherm­afbeelding 2024-03-22 om 10 20 22" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/4b89fc2a-ee8f-4359-98d0-dda8364575b6">
+
+<img width="471" alt="Scherm­afbeelding 2024-03-22 om 10 20 46" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/20168084-ea5b-4c9e-8120-e5666072dda9">
 
 ### Week 2 
 ### Week 3
