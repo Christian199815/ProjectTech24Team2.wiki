@@ -96,7 +96,7 @@
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p>ChatGPT heeft mij deze week weer goed geholpen met het bedenken van nieuwe functies die in modules gebouwd kunnen worden. Maar toen ik een probleem constateerde heeft het me niet kunnen helpen.</p>
 </li>
 
 <li>
@@ -111,7 +111,7 @@
 
 <li>
 <h4>Evalueren</h4>
-<p></p>
+<p>Het leer </p>
 </li>
 
 </ul>
@@ -121,7 +121,7 @@
 
 <li>
 <h4>Afbeeldingen toevoegen</h4>
-<p>Vorige week is de package van Multer voorbij gekomen. Maar deze week ben ik samen met Berry gaan kijken hoe deze package werkt en wat we nodig hebben om deze package zo goed mogelijk aan de praat te kunnen krijgen. Het was in het begin een beetje een struggle, van delen die wel of niet aangezet moesten worden. Maar uit eindelijk zijn we er toch uit gekomen.</p>
+<p>Vorige week is de package van Multer voorbij gekomen. Maar deze week ben ik samen met Berry gaan kijken hoe deze package werkt en wat we nodig hebben om deze package zo goed mogelijk aan de praat te kunnen krijgen. Het was in het begin een beetje een struggle, van delen die wel of niet aangezet moesten worden. Maar ben er nog steeds niet uitgekomen. De hulp van Berry kon niet baaten, nu kijken of Danny het mogelijk weet.</p>
 </li>
 
 </ul>
