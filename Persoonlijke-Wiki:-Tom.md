@@ -1,7 +1,7 @@
 
-# Week 4 (4-8 maart)
+
 <details open>
- <summary>Product</summary>
+ <summary>Week 4 (4-8 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
 Ik heb onderzocht hoe ik de API van The movie Database kan gebruiken om informatie over films en acteurs kan getten en kan weergeven op de pagina.
@@ -24,9 +24,9 @@ Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
 
 
 
-# Week 5 (11-15 maart)
+
 <details open>
- <summary>Product</summary>
+ <summary>Week 5 (11-15 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
 Wij(chris en ik) zijn bezig geweest met het koppelen van de acteurs en fe profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel.
@@ -46,6 +46,16 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 </details>
 
 
+
+<details open>
+ <summary>Week 6 (17-22 maart)</summary>
+<h2>Product (wat heb je onderzocht)</h2>
+
+</details
+
+
 <hr>
-<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Teamwerk">Naar feedback overview</a>
+
+
 
