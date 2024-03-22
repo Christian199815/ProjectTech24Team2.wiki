@@ -23,7 +23,8 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 ### Week 3
 Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
 
-In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. 
+In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. Ik heb de opdrachten gedaan die hierbij hoorden. Ik heb 1 inlogformulier gestyled in mijn style en ik heb samen met mijn groepje de code besproken. ``"Orienteren en begrijpen"``
+ 
 
 Hoe het proces is verlopen:
 1. Het concept bedenken > Mindmap maken, lo-fi wireframes uitschetsen 
@@ -36,7 +37,7 @@ Samen met mijn groepje zijn we onze ideeën gaan opschrijven.
 <img width="394" alt="Scherm­afbeelding 2024-03-22 om 10 33 31" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0d8b0f6f-047f-4a5b-b42b-a9b308dd6be5">
 
 Na het bedenken, zijn David en ik in Figma de ideeën gaan uitwerken. 
-In trello hebben wij onze pages verdeeld. 
+In Trello hebben wij onze pages verdeeld. 
 
 <img width="572" alt="Scherm­afbeelding 2024-03-22 om 10 38 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8b88eef5-af1c-4ff2-a806-05a2cd87c544">
 
