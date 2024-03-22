@@ -20,6 +20,14 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 
 
 ### Week 3
+Deze week stond vooral in het thema van de competentie: "Verbeelden & conceptualiseren". Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de frond-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
+
+Hoe het proces is verlopen:
+1. Het concept bedenken > Mindmap maken, lo-fi wireframes uitschetsen 
+2. De doelgroep > Wie? Wat vinden zij interessant? 
+3. Conceptualiseren > lo-fi wireframes uitwerken en deze uitwerken in Figma
+ 
+
 ### Week 4 
 ### week 5
 competentie Oriënteren en begrijpen
