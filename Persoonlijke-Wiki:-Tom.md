@@ -48,10 +48,89 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 
 
 <details open>
- <summary>Week 6 (17-22 maart)</summary>
-<h2>Product (wat heb je onderzocht)</h2>
+<summary>week 6 (18-22 maart)</summary>
 
-</details
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p></p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>[Docent]</h4>
+<p></p>
+</li>
+
+</ul>
+
+</details>
+
+
+<details open>
+<summary>week 7 (25-28 maart)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p></p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>[Docent]</h4>
+<p></p>
+</li>
+
+</ul>
+
+</details>
 
 
 <hr>
