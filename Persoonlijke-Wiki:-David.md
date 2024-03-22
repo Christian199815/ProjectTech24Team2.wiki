@@ -3,15 +3,11 @@
 ## Product - Movie Lounge.
 Wij hebben gekozen voor een matching pagina die op basis van movie-related elementen mensen aan elkaar matched. Toen ons concept stond, zijn Kim & ik begonnen met het designen van wire-frames. 
 
-<img width="598" alt="Screenshot 2024-03-08 at 11 59 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/1ec96103-360e-4fb5-a167-92a43ac1a3fa">
+<img width="924" alt="Screenshot 2024-03-22 at 12 43 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/1d166463-c677-499a-a0b6-6ae7dcd21697">
 
-Hiervoor heb ik inspiratie opgedaan uit andere designs van bestaande film websites.
+Hiervoor heb ik inspiratie opgedaan uit andere designs van bestaande film websites. Nadat de wire-frames klaar waren was het tijd om de kleur-stijl te bepalen, hiervoor hebben wij een moodboard gemaakt met designs en kleuren die wij gaaf vonden. Uiteindelijk, hebben wij gekozen voor een blauw rood thema.
 
-<img width="863" alt="Screenshot 2024-03-08 at 12 00 16" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/4bcf0649-cf29-4585-8eb5-abca387296c2">
-
-Nadat de wire-frames klaar waren was het tijd om de kleur-stijl te bepalen, hiervoor hebben wij een moodboard gemaakt met designs en kleuren die wij gaaf vonden. Uiteindelijk, hebben wij gekozen voor een blauw rood thema. 
-
-<img width="961" alt="Screenshot 2024-03-08 at 12 00 28" src="https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/4fc2e987-34ef-4aee-8780-27e09e73f154">
+![plaatjegithubinspo](https://github.com/Christian199815/ProjectTech24Team2/assets/143999252/66fe0af7-6c7a-4990-bd4c-2a2eec8bc09b)
 
 Vervolgens hebben wij de wire-frames vertaald naar high-fidelity design. 
 
