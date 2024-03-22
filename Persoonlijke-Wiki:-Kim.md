@@ -1,6 +1,7 @@
 ### Week 1
 In week 1 heb vooral mijn aandacht gelegd op de competentie "Oriënteren & begrijpen". In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
-![Uploading Scherm­afbeelding 2024-03-22 om 10.14.20.png…]()
+<img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/f257a121-7531-41a1-a5f3-12cb544f4a6a">
+
 
 
 
@@ -14,7 +15,9 @@ competentie Oriënteren en begrijpen
 <p>Voor ons idee zijn we naar inspiratie gaan zoeken en hebben we moodboard gemaakt. </p> 
 <p>David heeft op basis van de moodboard de styling verwerkt en een Hi-fi scherm gemaakt. Op basis van dit scherm gaan wij de andere schermen daar op afstemmen. </p>
 
-<p>Deze week heb ik geëxperimenteerd met het maken van de schermen, code schrijven, werken met dev-Kim in de Github repository.
+<p>Deze w
+<img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/70b00162-9f10-467f-8b93-d89a9305a0a8">
+eek heb ik geëxperimenteerd met het maken van de schermen, code schrijven, werken met dev-Kim in de Github repository.
 Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegeven. Er wordt geluisterd naar mijn vragen, mijn inbrengen in ideeën.</p>
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
