@@ -14,6 +14,7 @@ Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel h
 
 * `"Begrijpen & Oriënteren"`
 * `"Verbeelden & Conceptualiseren"`
+* `"Samen ontwerpen"`
 
 Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het `verbeelden & conceptualiseren`, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
 
@@ -21,7 +22,7 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 
 
 ### Week 3
-Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen.
+Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen. `competentie : Samen ontwerpen`
 
 In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. Ik heb de opdrachten gedaan die hierbij hoorden. Ik heb 1 inlogformulier gestyled in mijn style en ik heb samen met mijn groepje de code besproken. ``"Orienteren en begrijpen"``
  
@@ -54,7 +55,7 @@ Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen 
 
 
 ### Week 4 
-Deze week  
+Deze week 
 
 ### week 5
 competentie Oriënteren en begrijpen
