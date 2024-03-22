@@ -27,8 +27,25 @@ Hoe het proces is verlopen:
 2. De doelgroep > Wie? Wat vinden zij interessant? 
 3. Conceptualiseren > lo-fi wireframes uitwerken en deze uitwerken in Figma
 
+Samen met mijn groepje zijn we onze ideeën gaan opschrijven.
+<img width="395" alt="Scherm­afbeelding 2024-03-22 om 10 32 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/400a5b72-9f0b-479f-8160-30f7c2601305">
 
- 
+<img width="394" alt="Scherm­afbeelding 2024-03-22 om 10 33 31" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0d8b0f6f-047f-4a5b-b42b-a9b308dd6be5">
+
+Na het bedenken, zijn David en ik in Figma de ideeën gaan uitwerken. 
+In trello hebben wij onze pages verdeeld. 
+<img width="572" alt="Scherm­afbeelding 2024-03-22 om 10 38 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/8b88eef5-af1c-4ff2-a806-05a2cd87c544">
+
+Dit zijn mijn uitgewerkte schermen:
+<img width="431" alt="Scherm­afbeelding 2024-03-22 om 10 33 57" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/3deebd60-2f0d-4a7c-b133-ee56b9175a2a">
+<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 33 52" src="https://github.com/Christian199815/ProjectTech24Team2
+<img width="438" alt="Scherm­afbeelding 2024-03-22 om 10 34 09" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c7916f0f-e56c-428b-ad6d-0d53bf1191b6">
+/assets/150820324/c7bb4912-ec14-4b7a-b93f-bee90b564915">
+<img width="300" alt="Scherm­afbeelding 2024-03-22 om 10 04 21" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/dfe7bfd9-f037-4296-9018-b1dfd542ccf6">
+<img width="598" alt="Scherm­afbeelding 2024-03-22 om 10 40 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0b29c48a-d0b0-4030-a243-3c19ab0be6c9">
+
+
+
 
 ### Week 4 
 ### week 5
