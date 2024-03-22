@@ -1,5 +1,5 @@
 ### Week 1
-<more information> In week 1 heb vooral mijn aandacht gelegd op de competentie `"Oriënteren & begrijpen"`. In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
+<details> In week 1 heb vooral mijn aandacht gelegd op de competentie `"Oriënteren & begrijpen"`. In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
 <img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/f257a121-7531-41a1-a5f3-12cb544f4a6a">
 
 Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode. Ook heb ik meer geleerd over het gebruik van de **ReadME, Wiki & het gebruik van Licenses**. Nadat deze onderwerpen in de les zijn besproken, ben ik deze gaan toevoegen aan mijn eigen Github Tech project. 
@@ -8,10 +8,11 @@ Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode
 
 <img width="471" alt="Scherm­afbeelding 2024-03-22 om 10 20 46" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/20168084-ea5b-4c9e-8120-e5666072dda9">
 
-</more information>
+</details>
 
 
 ### Week 2 
+<details>
 Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel hiermee dat ik in deze week heb geleerd waar ik rekening mee zou moeten houden als front-ender met back-enders. Het is belangrijk om te weten hoe deze twee samen werken en hoe je gebruik kunt maken van de server & API's. Deze week heb ik de competenties:
 
 * `"Begrijpen & Oriënteren"`
@@ -21,7 +22,7 @@ Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel h
 Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het `verbeelden & conceptualiseren`, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
 
 <img width="1143" alt="Scherm­afbeelding 2024-03-22 om 10 27 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/48b7c9f3-438f-48ee-b61b-791b611763e9">
-
+</details>
 
 ### Week 3
 Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen. `competentie : Samen ontwerpen`
