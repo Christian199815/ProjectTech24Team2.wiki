@@ -27,7 +27,7 @@ Ik heb me deze week verdiept in de onderwerpen tech en visual.
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
 
 ## Week 5
-Deze week ben ik bezig geweest met de competenties **Verbeelden en conceptualiseren** & **Prototypen en uitwerken**. Eerst ben ik begonnen met het designen van de actor-page (verbeelden en conceptualiseren). Na een design te hebben gemaakt voor desktop & mobile ben die gaan vertalen naar code, met een mobile first approach natuurlijk. Ik merk dat ik steeds minder semantische tags als &gt;section
+Deze week ben ik bezig geweest met de competenties **Verbeelden en conceptualiseren** & **Prototypen en uitwerken**. Eerst ben ik begonnen met het designen van de actor-page (verbeelden en conceptualiseren). Na een design te hebben gemaakt voor desktop & mobile ben die gaan vertalen naar code, met een mobile first approach natuurlijk. Ik merk dat ik steeds minder semantische tags als <code>&lt;section&gt;</code>
 
 ## Week 6
 Deze week heb ik gewerkt aan de competentie **Prototypen en uitwerken**. Ik heb mij gefocused op het afronden van de actor-pagina, bij deze pagina heb ik met name gelet op het design vertalen naar code, de pagina responsive maken en het ruimte laten voor de data die wij uit de API op halen. Naast de data van de API zullen er ook enkele hard-coded features op de pagina komen om het ietsje interessanter te maken.
