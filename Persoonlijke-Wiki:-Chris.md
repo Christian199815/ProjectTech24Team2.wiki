@@ -130,6 +130,6 @@
 </details>
 
 <hr>
-<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Teamwerk">Naar Teamwerk</a>
 
 
