@@ -51,7 +51,7 @@ Dit zijn mijn uitgewerkte schermen:
 <img width="578" alt="Scherm­afbeelding 2024-03-22 om 10 43 52" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c33a9415-479f-4e0a-b063-3358ce2b75eb">
 ch24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
 
-Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. 
+Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. `samen ontwerpen`
 
 
 ### Week 4 
