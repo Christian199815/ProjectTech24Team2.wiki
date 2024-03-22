@@ -106,12 +106,12 @@
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>Ik ben deze week veel bezig geweest met het inbouwen van het opslaan van beeld materialen, maar tevergeefs</p>
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p>Het leer </p>
+<p>Het leer moment van deze week is daarom ook om niet alles zomaar over te nemen van ChatGPT zonder dat je weet wat het precies doet. Zo had ik allemaal "middleware" in mijn code gezet, zonder dat ik echt precies een idee heb wat het doet. Hierdoor is het voor mijn teamleden een stuk moeilijker om verder te laten zien. </p>
 </li>
 
 </ul>
