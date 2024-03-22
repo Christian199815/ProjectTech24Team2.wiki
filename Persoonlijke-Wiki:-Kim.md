@@ -14,6 +14,7 @@ Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel h
 * "Verbeelden & Conceptualiseren"
 
 Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het verbeelden & conceptualiseren, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
+<img width="1143" alt="Scherm­afbeelding 2024-03-22 om 10 27 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/48b7c9f3-438f-48ee-b61b-791b611763e9">
 
 
 ### Week 3
