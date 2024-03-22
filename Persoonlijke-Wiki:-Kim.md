@@ -1,5 +1,5 @@
 ### Week 1
-In week 1 heb vooral mijn aandacht gelegd op de competentie **"Oriënteren & begrijpen"**. In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
+In week 1 heb vooral mijn aandacht gelegd op de competentie `**"Oriënteren & begrijpen"**`. In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
 <img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/f257a121-7531-41a1-a5f3-12cb544f4a6a">
 
 Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode. Ook heb ik meer geleerd over het gebruik van de **ReadME, Wiki & het gebruik van Licenses**. Nadat deze onderwerpen in de les zijn besproken, ben ik deze gaan toevoegen aan mijn eigen Github Tech project. 
