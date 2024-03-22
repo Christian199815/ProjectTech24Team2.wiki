@@ -1,4 +1,9 @@
 ### Week 1
+In week 1 heb vooral mijn aandacht gelegd op de competentie "Oriënteren & begrijpen". In de eerste paar lessen ben ik de kennisbank gaan bestuderen. Na het bestuderen van de stof zijn er opdrachten gemaakt die hierop aansloten. 
+![Uploading Scherm­afbeelding 2024-03-22 om 10.14.20.png…]()
+
+
+
 ### Week 2 
 ### Week 3
 ### Week 4 
