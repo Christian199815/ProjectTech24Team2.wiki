@@ -11,7 +11,8 @@ Verder heb ik deze week meer geleerd over Github connecten met Visual Studiocode
 
 ### Week 2 
 Deze week stond centraal voor het verbinden van backend en frontend. Ik bedoel hiermee dat ik in deze week heb geleerd waar ik rekening mee zou moeten houden als front-ender met back-enders. Het is belangrijk om te weten hoe deze twee samen werken en hoe je gebruik kunt maken van de server & API's. Deze week heb ik de competenties:
-*` "Begrijpen & Oriënteren`
+
+* `"Begrijpen & Oriënteren"`
 * `"Verbeelden & Conceptualiseren"`
 
 Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag meer zou willen werken met de styling van een pagina, animaties en filtersystemen. Voor het `verbeelden & conceptualiseren`, heb ik met mijn groepje al globaal gehad over ons concept. In de volgende week wordt dit proces verder besproken, aangezien wij dit concept hebben aangepast. 
