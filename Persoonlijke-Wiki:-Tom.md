@@ -4,20 +4,40 @@
  <summary>Week 4 (4-8 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
-Ik heb onderzocht hoe ik de API van The movie Database kan gebruiken om informatie over films en acteurs kan getten en kan weergeven op de pagina.
+<ul>
 
-Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik heb de connectie kunnen leggen. Ik moet alleen nog even uitzoeken hoe het precies werkt met het loggen naar de DB.
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p>Ik heb onderzocht hoe ik de API van The movie Database kan gebruiken om informatie over films en acteurs kan getten en kan weergeven op de pagina.
 
-_process_<br>
-janken :')<br>
+Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik heb de connectie kunnen leggen. Ik moet alleen nog even uitzoeken hoe het precies werkt met het loggen naar de DB.</p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p>janken :')<br>
 We hebben 2 oplossingen gevonden, eentje is een omweg, dus deze gebruiken we niet.<br>
-Achteraf beter naar het voorbeeld kijken -x Berry
+Achteraf beter naar het voorbeeld kijken -x Berry.</p>
+</li>
 
-### Feedback vragen
+<li>
+<h4>Evalueren</h4>
+<p></p>
+</li>
 
+</ul>
 
-### Hulpvragen
-Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
+<li>
+<h4>[Docent]</h4>
+<p>Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.</p>
+</li>
+
+</ul>
 
 </details>
 
@@ -29,19 +49,40 @@ Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.
  <summary>Week 5 (11-15 maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
-Wij(chris en ik) zijn bezig geweest met het koppelen van de acteurs en fe profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel.
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p>Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit nog heel lastig, maar ben heel blij dat hij mij hier mee heeft geholpen, ik denk dat ik nu zelf ook dingen kan maken.</p>
+<vervolgens zijn wij(chris en ik) bezig geweest met het koppelen van de acteurs en fe profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel.
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p>Tijdens het uitleggen van de de code hebben chris en ik samen de code gemaakt. Helaas werkt het nog niet, maar we gaan het zo snel mogelijk fixen. Als dit werkt, kan ik zelf goed aan de slag.</p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p>Het ging al een stuk beter, ipv dat Chris alles voorkauwde, liet hij mij zelf gissen en tot een oplossing komen, dit werkte goed.</p>
+</li>
+
+</ul>
+
+<li>
+<h4>[Docent]</h4>
+<p></p>
+</li>
+
+</ul>
 
 
-_process_<br>
-Tijdens het uitleggen van de de code hebben chris en ik samen de code gemaakt. Helaas werkt het nog niet, maar we gaan het zo snel mogelijk fixen. Als dit werkt, kan ik zelf goed aan de slag.
 
-
-### Feedback vragen
-
-
-
-### Hulpvragen
-Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit nog heel lastig, maar ben heel blij dat hij mij hier mee heeft geholpen, ik denk dat ik nu zelf ook dingen kan maken.
 
 </details>
 
@@ -108,7 +149,8 @@ Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit n
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>Deze week ben ik aan de slag gegaan met nog een sectie toevoegen. Ook heb ik de series toegevoegd en een zoek knop die in de database van TMDB gaat zoeken. Hier ben ik best blij mee, want hier heeft een hoop tijd in gezeten en het werkt eindelijk!<br>
+Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een naam of een titel verkeerd invult, dat hij gaat zoeken op dingen die er op lijken.</p>
 </li>
 
 <li>
