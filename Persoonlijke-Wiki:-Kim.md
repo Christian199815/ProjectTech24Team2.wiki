@@ -25,6 +25,7 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 </details>
 
 ### Week 3
+<details>
 Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen. `competentie : Samen ontwerpen`
 
 In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. Ik heb de opdrachten gedaan die hierbij hoorden. Ik heb 1 inlogformulier gestyled in mijn style en ik heb samen met mijn groepje de code besproken. ``"Orienteren en begrijpen"``
@@ -55,12 +56,15 @@ Dit zijn mijn uitgewerkte schermen:
 ch24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
 
 Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. `samen ontwerpen`
-
+</details>
 
 ### Week 4 
+<details>
 Deze week 
+</details>
 
 ### week 5
+<details>
 competentie Oriënteren en begrijpen
 
 <p> Voor deze week ben ik samen met David in Figma de pages gaan opstellen. Eerst de lo-fi versie</p>
@@ -73,15 +77,29 @@ eek heb ik geëxperimenteerd met het maken van de schermen, code schrijven, werk
 Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegeven. Er wordt geluisterd naar mijn vragen, mijn inbrengen in ideeën.</p>
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
+</details>
 
 ### Week 6
+<details>
 competentie verbeelden en conceptualiseren
+</details>
 
 ### Week 7
-### Week 8 
-### Week 9 
-### Week 10
+<details>
+</details>
 
+### Week 8 
+<details>
+</details>
+
+### Week 9 
+<details>
+</details>
+
+### Week 10
+<details>
+
+</details>
 
 ### week 5
 * <p>moodboards</p>
