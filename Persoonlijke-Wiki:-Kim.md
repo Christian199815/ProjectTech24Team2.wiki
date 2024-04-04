@@ -62,7 +62,7 @@ Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen 
 <details>
 <p>Deze week begon het opzetten van de pagina's & code. Als eerst kwam de "Sign up" page. </p>
 
-* `"Begrijpen & Oriënteren"`
+* `" Competentie A & B"`
 * `"Verbeelden & Conceptualiseren"`
 * `"Samen ontwerpen"`
 
