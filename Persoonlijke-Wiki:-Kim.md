@@ -62,7 +62,11 @@ Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen 
 <details>
 Deze week begon het opzetten van de pagina's & code. Als eerst kwam de "Sign up" page. 
 A & B: Op basis van de moodboards & de ontwerpen die zijn gemaakt in Figma ben ik begonnen met het opzetten van de code. 
-C : De sign up page is aangepast in design omdat de indeling niet helemaal handig was. Uiteindelijk ben ik ook wat items gaan toevoegen in de code. 
+C : De sign up page is aangepast in design omdat de indeling niet helemaal handig was. Uiteindelijk ben ik ook wat items gaan toevoegen in de code. Dit zou de experience van de gebruiker makkelijker maken. Ook is het beter voor de indeling van het formulier. 
+D & E: David kwam met deze aanpassing voor het formulier aangezien hij de "sign in" aan het maken was en er wel gedacht werd aan consistency.
+
+
+
 <img width="608" alt="Scherm­afbeelding 2024-04-04 om 12 33 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/d2841025-919e-485b-ba2f-7f29436060b4">
 
 <img width="500" alt="Scherm­afbeelding 2024-04-04 om 12 34 19" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5cb2b352-5e48-461a-9949-f12fbf12b0f5">
