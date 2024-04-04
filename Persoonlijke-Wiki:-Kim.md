@@ -62,6 +62,10 @@ Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen 
 <details>
 <p>Deze week begon het opzetten van de pagina's & code. Als eerst kwam de "Sign up" page. </p>
 
+* `"Begrijpen & Oriënteren"`
+* `"Verbeelden & Conceptualiseren"`
+* `"Samen ontwerpen"`
+
 <p> *`A & B:` Op basis van de moodboards & de ontwerpen die zijn gemaakt in Figma ben ik begonnen met het opzetten van de code. </p>
 <p> *`C:` De sign up page is aangepast in design omdat de indeling niet helemaal handig was. Uiteindelijk ben ik ook wat items gaan toevoegen in de code. Dit zou de experience van de gebruiker makkelijker maken. Ook is het beter voor de indeling van het formulier. </p>
 <p> *`D & E:` David kwam met deze aanpassing voor het formulier aangezien hij de "sign in" aan het maken was en er wel gedacht werd aan consistency.
