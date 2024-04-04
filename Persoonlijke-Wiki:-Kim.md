@@ -64,7 +64,8 @@ Deze week begon het opzetten van de pagina's & code. Als eerst kwam de "Sign up"
 A & B: Op basis van de moodboards & de ontwerpen die zijn gemaakt in Figma ben ik begonnen met het opzetten van de code. 
 C : De sign up page is aangepast in design omdat de indeling niet helemaal handig was. Uiteindelijk ben ik ook wat items gaan toevoegen in de code. 
 <img width="608" alt="Scherm­afbeelding 2024-04-04 om 12 33 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/d2841025-919e-485b-ba2f-7f29436060b4">
-<img width="622" alt="Scherm­afbeelding 2024-04-04 om 12 32 50" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/6bcfddf8-b73a-4462-b2f4-49a020c9c0c4">
+
+<img width="500" alt="Scherm­afbeelding 2024-04-04 om 12 34 19" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5cb2b352-5e48-461a-9949-f12fbf12b0f5">
 
 </details>
 
