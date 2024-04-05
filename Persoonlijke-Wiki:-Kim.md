@@ -118,6 +118,7 @@ competentie verbeelden en conceptualiseren
 </details>
 
 ### week 5
+<details>
 * <p>moodboards</p>
 * <p>Figma lo-fi & hi-fi</p>
 <img width="661" alt="Scherm­afbeelding 2024-03-08 om 12 01 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/72e9f5c1-4f2b-4a73-9d90-271b4bdfb40f">
@@ -138,12 +139,15 @@ feedback ontvangen
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
 
+</details>
+
 ### week 6 
+<details>
 <p>In deze week heb ik met mijn groepje de feedback verwerkt.</p>
 <ul>
 <li> Onze persoonlijke devs gemerched</li>
 <li> Nieuwe branches aanmaken </li>
 <li> Ik heb ook gewerkt aan de Sign up page. Ik ben er bijna klaar mee zodat ik verder kan gaan werken aan mijn andere taken. </li>
 </ul>
-
+</details>
 
