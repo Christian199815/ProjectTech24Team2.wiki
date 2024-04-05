@@ -110,6 +110,7 @@ competentie verbeelden en conceptualiseren
 
 ### Week 9 
 <details>
+<p>De laatste week is aangebroken en in deze week heb ik veel geleerd over het samenvoegen van front-end met back-end</p>
 </details>
 
 ### Week 10
