@@ -35,6 +35,9 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
     --color-hover1: rgba(0, 0, 0, 0.1);
 
 ***
+<img width="497" alt="Scherm­afbeelding 2024-04-06 om 19 28 33" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/fee7b0ac-0b82-4380-a9ea-3e383ae8492b">
+<p> De hex-codes van de kleuren </p>
+
 
 
 
