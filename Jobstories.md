@@ -19,6 +19,7 @@
 
 Uit deze Job Stories hebben wij de belangerijkste functionaliteiten verder uitgewerkt door steeds een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
 
+
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
 
 
