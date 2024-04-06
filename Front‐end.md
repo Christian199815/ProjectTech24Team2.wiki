@@ -38,8 +38,18 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 <img width="497" alt="Scherm­afbeelding 2024-04-06 om 19 28 33" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/fee7b0ac-0b82-4380-a9ea-3e383ae8492b">
 <p> De hex-codes van de kleuren </p>
 
+***
+<p> De font </p>
+
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
 
 ***
+
 <img width="610" alt="Scherm­afbeelding 2024-04-06 om 19 29 53" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/2b7ca063-1723-448e-90fa-63b08269687a">
 <p> De styling van de bais code </p>
 
