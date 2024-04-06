@@ -2,8 +2,11 @@
 <img width="714" alt="Scherm­afbeelding 2024-04-06 om 18 00 39" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/159a2fba-91d0-4908-9efc-e6b3fa8d2d8f">
 
 _Wanneer ik_ de webpagina van Movie Lounge voor de eerste keer bezoek, wil ik een account maken, zodat ik gebruik kan maken van de webpagina. 
+
 _Wanneer ik_ een film zie die ik leuk vind, wil ik die film liken, zodat ik deze terug kan vinden in mijn favorieten. 
+
 _Wanneer ik_ fan ben van een film, acteur of regisseur,  wil ik deze opzoeken, zodat ik ze makkelijker kan vinden in de webpagina. 
+
 _Wanneer ik_ een acteur of een film heel leuk vind, wil ik comments plaatsen, zodat ik mijn mening kan delen en kan communiceren met andere mensen. 
 
 Wanneer ik een film zie op de webpagina, wil ik meer informatie te zien krijgen als ik erop klik, zodat ik meer inzicht krijg of ik deze moet gaan toevoegen aan mijn favorieten. 
