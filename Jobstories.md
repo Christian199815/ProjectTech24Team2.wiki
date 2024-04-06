@@ -1,25 +1,26 @@
 
 <img width="714" alt="Scherm­afbeelding 2024-04-06 om 18 00 39" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/159a2fba-91d0-4908-9efc-e6b3fa8d2d8f">
 
-_Wanneer ik_ de webpagina van Movie Lounge voor de eerste keer bezoek, wil ik een account maken, zodat ik gebruik kan maken van de webpagina. 
+* _Wanneer ik_ de webpagina van Movie Lounge voor de eerste keer bezoek, wil ik een account maken, zodat ik gebruik kan maken van de webpagina. 
 
-_Wanneer ik_ een film zie die ik leuk vind, wil ik die film liken, zodat ik deze terug kan vinden in mijn favorieten. 
+* _Wanneer ik_ een film zie die ik leuk vind, wil ik die film liken, zodat ik deze terug kan vinden in mijn favorieten. 
 
-_Wanneer ik_ fan ben van een film, acteur of regisseur,  wil ik deze opzoeken, zodat ik ze makkelijker kan vinden in de webpagina. 
+* _Wanneer ik_ fan ben van een film, acteur of regisseur,  wil ik deze opzoeken, zodat ik ze makkelijker kan vinden in de webpagina. 
 
-_Wanneer ik_ een acteur of een film heel leuk vind, wil ik comments plaatsen, zodat ik mijn mening kan delen en kan communiceren met andere mensen. 
+* _Wanneer ik_ een acteur of een film heel leuk vind, wil ik comments plaatsen, zodat ik mijn mening kan delen en kan communiceren met andere mensen. 
 
-Wanneer ik een film zie op de webpagina, wil ik meer informatie te zien krijgen als ik erop klik, zodat ik meer inzicht krijg of ik deze moet gaan toevoegen aan mijn favorieten. 
+* _Wanneer ik_ een film zie op de webpagina, wil ik meer informatie te zien krijgen als ik erop klik, zodat ik meer inzicht krijg of ik deze moet gaan toevoegen aan mijn favorieten. 
+
+*_ Wanneer ik _ niet verder kan op de webpagina door welke omstandigheid dan ook, wil ik feedback ontvangen, zodat ik weet wat ik kan doen om het op te lossen en/of wat de situatie is.
+
+* _Wanneer ik _ iemand vind waarmee ik wil connecten/verbinden, wil ik een vriendschapverzoek kunnen sturen, zodat die persoon mij kan accepteren. 
+
+* _Wanneer ik _ een account opstel, 
 
 
 
 
 <!--1. Wanneer ik de webpagina voor de eerste keer bezoek, wil ik een account kunnen aanmaken, zodat ik een gepersonaliseerde profiel heb.
-2. Wanneer ik wil programmeren maar geen idee heb wat, wil ik een overzicht van ideeen zien, zodat ik een kan kiezen welk idee ik ga uitwerken.
-3. Wanneer ik een idee in een taal wil maken, wil ik als filter deze taal kunnen selecteren zodat ik geen syntax errors krijg.
-4. Wanneer ik vast loop bij een onderdeel van mijn code, wil ik graag stapsgewijs hints kunnen ontvangen zodat ik zelf tot een oplossing kan komen.
-5. Wanneer ik vast loop bij een onderdeel van mijn code, wil ik graag voorbeeld projecten van andere kunnen inzien zodat ik tot een oplossing kan komen.
-5. --- kom ik later op --- -->
 
 
 1. Wanneer ik op de webpagina kom wil ik rond kunnen kijken, blogs kunnen lezen en informatie bekijken over films.
