@@ -1,5 +1,12 @@
 # Design keuzes
+<p> In het begin van het project zijn wij als groep (inclusief de back-enders) gaan kijken naar ons concept. Films is een breed onderwerp en het spreekt veel mensen aan. Onze doelgroep zijn film liefhebbers. Ons proces begon met het verdiepen in de doelgroep. Wat vinden zij aantrekkelijk aan films of bioscopen? Wat is de sfeer, wat valt goed bij deze doelgroep en wat kun je beter vermijden? 
 
+De keuzes: 
+De naam van onze website zegt het al : Movie Lounge.
+Het is de bedoeling dat onze website een vertrouwde indruk geeft, waar je lang op kan zoeken en waar je veel informatie kan vinden, maar het belangrijkste > Het is toegankelijk voor iedereen (met een account). 
+
+De woorden die voor verbeelding spreken: 
+Vertrouwd, toegankelijk, lounge, films, vrije tijd
 
 ## style guide
 Movie lounge is te gebruiken op verschillende devices, namelijk; 
