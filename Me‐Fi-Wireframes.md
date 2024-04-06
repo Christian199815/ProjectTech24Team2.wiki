@@ -19,7 +19,7 @@
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
 <h2>Account page: Vernieuwde versie </h2>
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d73573a6-ab0f-44f6-8f88-a2b241341c9d" alt="image of our brainstorm session" width="50%" />
+<img width="586" alt="Scherm­afbeelding 2024-04-06 om 18 34 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/f1b324a5-7624-43cf-b7fa-05e177a21d18">
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
 <hr class:solid>
