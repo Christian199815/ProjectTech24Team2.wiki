@@ -39,7 +39,7 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 <p> De hex-codes van de kleuren </p>
 
 ***
-<p> De font </p>
+**<p> De font </p>**
 
 <p>
 link rel="preconnect" href="https://fonts.googleapis.com"
