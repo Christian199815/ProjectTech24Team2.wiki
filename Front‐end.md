@@ -41,7 +41,7 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 
 ***
 <img width="610" alt="Scherm­afbeelding 2024-04-06 om 19 29 53" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/2b7ca063-1723-448e-90fa-63b08269687a">
-<p> De basics voor de code </p>
+<p> De styling van de bais code </p>
 
 
 
