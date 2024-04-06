@@ -43,6 +43,10 @@
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4e4430d2-cfae-4ecc-8060-15d45ce3ecf1" alt="image of our brainstorm session" width="50%" />
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
+<h2>Product: Error</h2>
+<img width="363" alt="Scherm­afbeelding 2024-04-06 om 18 40 52" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/b469716d-337d-4c2d-9370-c373eb9430f6">
+<p>Dit krijgt de gebruiker te zien als er een error is</p>
+
 
 
 <hr>
