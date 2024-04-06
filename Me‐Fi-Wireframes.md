@@ -28,9 +28,9 @@
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/251917e1-ed95-49ba-b154-8da3ed7c4c1a" alt="image of our brainstorm session" width="50%" />
 <p>Dit is de hoofdpagina waarop alle films, acteurs en regisseurs te vinden zijn.</p>
 
-<h2>Overview: Ingelogd</h2>
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/6d73b1b8-8425-4e4a-8f15-abfd1627bd93" alt="image of our brainstorm session" width="50%" />
-<p>Nu dat de gebruiker ingelogd is, is nu ook te zien .</p>
+<h2>Overview</h2>
+<img width="575" alt="Scherm­afbeelding 2024-04-06 om 18 37 39" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/936b0576-a12c-4bab-af0e-5272fb09f758">
+<p>Overview page van alle films voor de gebruiker (op de home page)</p>
 
 <h2>Overview: Horizontale Scroll velden</h2>
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/06effb2f-9c72-44dd-88a4-0dcf48465b6a" alt="image of our brainstorm session" width="50%" />
