@@ -1,6 +1,10 @@
 <h2>Sign Up</h2>
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406" alt="image of our brainstorm session" width="50%" />
 <p>Waar het email adres, wachtwoord en de geboorte datum opgeslagen worden</p>
+<p> Later aangepast </p>
+<img width="565" alt="Scherm­afbeelding 2024-04-06 om 18 28 54" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/a41b9b62-3c8e-459d-9383-e160f0fe111b">
+
+
 
 <hr class:solid>
 
