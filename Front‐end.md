@@ -6,6 +6,12 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 * Desktop: min: 700px ;
 * Mobile: max 700px ;
 
+<img width="574" alt="Scherm­afbeelding 2024-04-06 om 19 19 08" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/98ae12a9-99dc-4b7c-86e0-fd872b4a2d11">
+<p> Hier zie je een voorbeeld van de layout op verschillende devices </p>
+
+
+
+
 
 
 
