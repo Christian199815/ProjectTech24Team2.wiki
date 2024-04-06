@@ -1,4 +1,5 @@
-When___ I want ____ So i can ___
+
+<img width="714" alt="Scherm­afbeelding 2024-04-06 om 18 00 39" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/159a2fba-91d0-4908-9efc-e6b3fa8d2d8f">
 
 <!--1. Wanneer ik de webpagina voor de eerste keer bezoek, wil ik een account kunnen aanmaken, zodat ik een gepersonaliseerde profiel heb.
 2. Wanneer ik wil programmeren maar geen idee heb wat, wil ik een overzicht van ideeen zien, zodat ik een kan kiezen welk idee ik ga uitwerken.
