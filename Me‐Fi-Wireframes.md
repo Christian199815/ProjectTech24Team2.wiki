@@ -14,11 +14,11 @@
 
 <hr class:solid>
 
-<h2>Account page: Versie 1</h2>
+<h2>Account page: Oude versie </h2>
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/cf0a59cb-308e-4d43-8aaf-3f117e24172d" alt="image of our brainstorm session" width="50%" />
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
-<h2>Account page: Versie 2</h2>
+<h2>Account page: Vernieuwde versie </h2>
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/d73573a6-ab0f-44f6-8f88-a2b241341c9d" alt="image of our brainstorm session" width="50%" />
 <p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
