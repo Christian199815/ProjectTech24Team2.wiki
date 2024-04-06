@@ -42,11 +42,14 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 <p> De font </p>
 
 <p>
-``link rel="preconnect" href="https://fonts.googleapis.com"``
-``link rel="preconnect" href="https://fonts.gstatic.com" crossorigin``
-``link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"``
-``rel="stylesheet"``
+link rel="preconnect" href="https://fonts.googleapis.com"
+link rel="preconnect" href="https://fonts.gstatic.com" crossorigin
+link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+rel="stylesheet"
 </p>
+
+<img width="1067" alt="Scherm­afbeelding 2024-04-06 om 19 35 45" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5f26955b-827e-4a75-b848-4be7dab001cd">
+
 
 ***
 
