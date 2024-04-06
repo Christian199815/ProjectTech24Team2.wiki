@@ -15,8 +15,11 @@
 
 * _Wanneer ik _ iemand vind waarmee ik wil connecten/verbinden, wil ik een vriendschapverzoek kunnen sturen, zodat die persoon mij kan accepteren. 
 
-* _Wanneer ik _ een account opstel, 
+* _Wanneer ik_ een favoriete film/acteur of regisseur heb, wil ik hier met andere mensen over kunnen praten, zodat ik mij kan verbinden met andere mensen met dezelfde interesses.
 
+Uit deze Job Stories hebben wij de belangerijkste functionaliteiten verder uitgewerkt door steeds een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
+
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
 
 
 
@@ -28,7 +31,4 @@
 3. Wanneer ik een favoriete film/acteur of regisseur heb, wil ik hier met andere mensen over kunnen praten.
 4. Wanneer ik op de overview pagina ben, wil ik films kunnen 'favorite'.
 5. Wanneer ik niet ingelogd ben, wil ik niet de blogs kunnen lezen.
-
-Uit deze Job Stories hebben wij de belangerijkste functionaliteiten verder uitgewerkt door steeds een [requirements list](https://github.com/Christian199815/ProjectTech24Team2/wiki/Requirement-list) op te stellen.
-
-<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki">Naar home</a>
+ -->
