@@ -11,6 +11,27 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 
 ### De basic styling 
 
+   /* primary colors */
+    --color-primary-tint1: #101727;
+    --color-primary-tint2: #152037;
+    --color-primary-tint3: #A2BFFF;
+
+    /* secondary colors */
+    --color-secondary-tint1: #D6211F;
+
+    /* backgrounds colors */
+    --color-defaultbackground: #101727;
+    --color-secondarybackground: #152037;
+    --color-headerbackground: #1B2B4F;
+
+    /* font colors */
+    --color-headerfontcolor: #fff;
+
+    /* miscellaneous */
+    --color-devider: rgba(255, 255, 255, 0.33);
+    --color-shadow: rgba(0, 0, 0, 0.33);
+    --color-hover1: rgba(0, 0, 0, 0.1);
+
 
 
 
