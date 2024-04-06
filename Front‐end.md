@@ -1,1 +1,2 @@
-bla
+# Design keuzes
+## style guide
