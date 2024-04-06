@@ -8,6 +8,16 @@ Het is de bedoeling dat onze website een vertrouwde indruk geeft, waar je lang o
 De woorden die voor verbeelding spreken: 
 Vertrouwd, toegankelijk, lounge, films, vrije tijd
 
+Er zijn 2 moodboards gemaakt:
+1. De concurrentie / Voorbeelden
+
+<img width="535" alt="Scherm­afbeelding 2024-04-06 om 19 46 05" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/7362d38b-c763-49b3-84ad-92946211a10a">
+
+
+2. De sfeer van Movie Lounge
+<img width="427" alt="Scherm­afbeelding 2024-04-06 om 19 48 22" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/b86be206-ffed-4582-a15e-2fd6a579522a">
+
+
 ## style guide
 Movie lounge is te gebruiken op verschillende devices, namelijk; 
 * Desktop: min: 700px ;
