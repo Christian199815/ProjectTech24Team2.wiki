@@ -10,8 +10,8 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
 <p> Hier zie je een voorbeeld van de layout op verschillende devices </p>
 
 ### De basic styling 
-
-   /* primary colors */
+`
+    /* primary colors */
     --color-primary-tint1: #101727;
     --color-primary-tint2: #152037;
     --color-primary-tint3: #A2BFFF;
@@ -31,8 +31,7 @@ Movie lounge is te gebruiken op verschillende devices, namelijk;
     --color-devider: rgba(255, 255, 255, 0.33);
     --color-shadow: rgba(0, 0, 0, 0.33);
     --color-hover1: rgba(0, 0, 0, 0.1);
-
-
+`
 
 
 
