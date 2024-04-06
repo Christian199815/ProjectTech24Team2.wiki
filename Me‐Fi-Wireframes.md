@@ -2,7 +2,7 @@
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/4f80bad4-83e4-4854-b92c-7df9aa22d406" alt="image of our brainstorm session" width="50%" />
 <p>Waar het email adres, wachtwoord en de geboorte datum opgeslagen worden</p>
 <p> Later aangepast </p>
-<img width="529" alt="Scherm­afbeelding 2024-04-06 om 18 30 23" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/52c04a5c-f1f5-4aa9-ac73-64bd81b2b85a">
+<img width="529" alt="Scherm­afbeelding 2024-04-06 om 18 30 23" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/52c04a5c-f1f5-4aa9-ac73-64bd81b2b85a" width="50% >
 
 
 
