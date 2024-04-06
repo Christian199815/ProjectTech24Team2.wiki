@@ -36,8 +36,8 @@
 
 <hr>
  
-<h2>Overview >
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/bf2d2353-8a54-430a-844c-64cda109f814" alt="image of our brainstorm session" width="50%" />
+<h2></h2>
+
 
 
 <h2>Error </h2>
