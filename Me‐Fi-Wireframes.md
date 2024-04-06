@@ -29,10 +29,6 @@
 <p>Overview page op de home page</p>
 <p>Dit is de hoofdpagina waarop alle films, acteurs en regisseurs te vinden zijn.</p>
 
-<h2>Overview: Horizontale Scroll velden</h2>
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/06effb2f-9c72-44dd-88a4-0dcf48465b6a" alt="image of our brainstorm session" width="50%" />
-<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
-
 <hr class:solid>
 
 <h2>Product: Actor/Director</h2>
