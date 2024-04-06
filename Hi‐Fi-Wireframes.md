@@ -36,13 +36,13 @@
 
 <hr>
  
-<h2>Overview - V1</h2>
+<h2>Overview >
 <img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/bf2d2353-8a54-430a-844c-64cda109f814" alt="image of our brainstorm session" width="50%" />
-<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
 
-<h2>Overview - V2</h2>
-<img src="https://github.com/Christian199815/ProjectTech24Team2/assets/45289692/c437bb25-9f5f-4c1f-8890-72aee37167d5" alt="image of our brainstorm session" width="50%" />
-<p>Wat de gebuiker te zien krijgt als hij/zij ingelogd is.</p>
+
+<h2>Error </h2>
+<img width="510" alt="Scherm­afbeelding 2024-04-06 om 18 45 09" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/4e4093d8-d1eb-438b-8797-068a4c443749">
+<p> Met dit scherm wordt de gebruiker geïnformeerd over een error/foutmelding. In de eerste versie is er ook een knop toegevoegd voor een mogelijke oplossing voor een gebruiker. 
 
 
 <hr>
