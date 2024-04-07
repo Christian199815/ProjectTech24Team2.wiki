@@ -71,8 +71,6 @@ Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen 
 <p> *`D & E:` David kwam met deze aanpassing voor het formulier aangezien hij de "sign in" aan het maken was en er wel gedacht werd aan consistency.
 </p>
 
-
-
 <img width="608" alt="Scherm­afbeelding 2024-04-04 om 12 33 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/d2841025-919e-485b-ba2f-7f29436060b4">
 
 <img width="500" alt="Scherm­afbeelding 2024-04-04 om 12 34 19" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5cb2b352-5e48-461a-9949-f12fbf12b0f5">
@@ -97,7 +95,7 @@ Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegev
 
 ### Week 6
 <details>
-competentie verbeelden en conceptualiseren
+<p> Aangezien ik vorige week vast liep met het werken in de devs en het ophalen van de juiste code. Ben ik deze week begonnen met de html van de Sign up page. Ook heb ik al wat gewerkt aan de css styling. 
 </details>
 
 ### Week 7
@@ -106,16 +104,12 @@ competentie verbeelden en conceptualiseren
 
 ### Week 8 
 <details>
+<p> In deze week heb ik de error page gemaakt en de account page afgemaakt van styling voordat deze pagina's naar de dev zijn gepushed. </p>
 </details>
 
 ### Week 9 
 <details>
 <p>De laatste week is aangebroken en in deze week heb ik veel geleerd over het samenvoegen van front-end met back-end</p>
-</details>
-
-### Week 10
-<details>
-
 </details>
 
 ### week 5
