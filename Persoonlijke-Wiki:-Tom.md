@@ -1,6 +1,6 @@
 
 
-<details open>
+<details>
  <summary>Week 4 (4-8 Maart)</summary>
 <h2>API</h2>
 
@@ -48,7 +48,7 @@ Hier kreeg ik dus het volgende resultaat mee op de pagina!
 
 
 
-<details open>
+<details>
  <summary>Week 5 (11-15 Maart)</summary>
 <h2>Toevoegen van ID naar eigen database</h2>
 
@@ -89,7 +89,7 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 
 
 
-<details open>
+<details>
 <summary>week 6 (18-22 Maart)</summary>
 
 <h3>Koppelen profiel en database</h3>
@@ -136,7 +136,7 @@ Het werkt! ik heb inderdaad gekeken bij de eerste like of er een array is of nie
 </details>
 
 
-<details open>
+<details>
 <summary>week 7 (25-28 Maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -184,7 +184,7 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 
 </details>
 
-<details open>
+<details>
 <summary>week 8 (2-5 April)</summary>
 
 <h3>CMD Competenties</h3>
