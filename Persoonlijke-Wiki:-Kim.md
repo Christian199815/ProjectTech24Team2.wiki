@@ -29,7 +29,7 @@ Aan het eind van deze week heb ik de richting Front-end gekozen, omdat ik graag 
 
 ### Week 3
 <details>
-Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen. `competentie : Samen ontwerpen`
+Deze week stond vooral in het thema van de competentie: `"Verbeelden & conceptualiseren"`. Maar in samenwerking met de kennis die is opgedaan in de 2 weken hiervoor. Het is belangrijk dat de functies mogelijk moeten zijn voor de front-enders als voor de back-enders. Als groep zijn wij ons concept gaan uitschrijven in onderdelen. `competentie : Samen ontwerpen`.
 
 In de eerste 2 lessen van deze week is er ook aandacht besteed aan formulieren en werken met data ophalen & API. Ik heb de opdrachten gedaan die hierbij hoorden. Ik heb 1 inlogformulier gestyled in mijn style en ik heb samen met mijn groepje de code besproken. ``"Orienteren en begrijpen"``
  
