@@ -40,7 +40,7 @@
 </details>
 <hr>
 
-<details>
+<details open>
 <summary>Week 2 (19-23 Februari)</summary>
 
 <h3>CMD Competenties</h3>
@@ -82,7 +82,7 @@
 </details>
 <hr>
 
-<details>
+<details open>
 <summary>Week 3 (26 Februari - 1 Maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -126,7 +126,7 @@
 <hr>
 
 
-<details>
+<details open>
 <summary>Week 4 (4-8 Maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -169,7 +169,7 @@
 </details>
 <hr>
 
-<details>
+<details open>
  <summary>Week 5 (11-15 Maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -216,7 +216,7 @@
 
 <hr>
 
-<details>
+<details open>
 <summary>Week 6 (18-22 Maart)</summary>
 
 <h3>CMD Competenties</h3>
@@ -257,7 +257,7 @@
 
 </details>
 <hr>
-<details>
+<details open>
 <summary>Week 7 (25-28 Maart</summary>
 
 <h3>CMD Competenties</h3>
@@ -297,7 +297,7 @@
 
 </details>
 <hr>
-<details>
+<details open>
 <summary>Week 8 (2-5 April)</summary>
 
 <h3>CMD Competenties</h3>
