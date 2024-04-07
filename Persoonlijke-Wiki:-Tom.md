@@ -99,7 +99,7 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 <li>
 <h4>Oriënteren en Begrijpen</h4>
 <p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) Api. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs. Dit heb ik gedaan door mij wat verder te verdiepen in de API, zo kan ik alle trending films/series acteurs binnen halen.</p>
-<img width="500" alt="Screenshot 2024-04-07 at 21 36 45" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/de04dbff-31f6-43a9-9866-966af7298d05">
+<img width="400" alt="Screenshot 2024-04-07 at 21 36 45" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/de04dbff-31f6-43a9-9866-966af7298d05">
 
 
 </li>
@@ -109,35 +109,30 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 <p>De gebruiker wilt graag alle gelikede films, series en acteurs zien. Dit kan ik doen door de Arrays op te roepen uit onze eigen database en voor elk item een list item te renderen.</p>
 
 
-<img width="500" alt="Screenshot 2024-04-07 at 21 31 25" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/700fec21-4def-4cfc-ae02-25d626b5b98b">
+<img width="400" alt="Screenshot 2024-04-07 at 21 31 25" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/700fec21-4def-4cfc-ae02-25d626b5b98b">
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
 <p>Samen met Chris heb ik een functie gemaakt dat met de huidige acteur opgeslagen wordt in onze database. Deze kan ik nu vervolgens loggen op de profiel pagina.
-Alleen gaat het profiel pagina nu kapot als de array leeg is. 
+Alleen gaat de profiel pagina nu kapot als de array leeg is. De oplossing is denk ik om een array aan te maken op het moment dat de eerste like wordt gegeven. Zo kan ik een if statement geven om te kijken of er een array is of niet.
 
+[UPDATE]
+Het werkt! ik heb inderdaad gekeken bij de eerste like of er een array is of niet, en dan maakt hij er eentje aan en voegt hij het ID toe.
+<br>
 </p>
+<img width="400" alt="Screenshot 2024-04-07 at 21 49 58" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/497014b2-8534-473f-89b9-9a81815b4fa4">
+
+
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p></p>
+<p>---</p>
 </li>
 
 </ul>
 
-<hr>
-
-<h3>Hulp</h3>
-<ul>
-
-<li>
-<h4>[Docent]</h4>
-<p></p>
-</li>
-
-</ul>
 
 </details>
 
@@ -166,19 +161,7 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 
 <li>
 <h4>Evalueren</h4>
-<p></p>
-</li>
-
-</ul>
-
-<hr>
-
-<h3>Hulp</h3>
-<ul>
-
-<li>
-<h4>[Docent]</h4>
-<p></p>
+<p>---</p>
 </li>
 
 </ul>
@@ -215,15 +198,6 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 
 <hr>
 
-<h3>Hulp</h3>
-<ul>
-
-<li>
-<h4>[Docent]</h4>
-<p></p>
-</li>
-
-</ul>
 
 </details>
 
