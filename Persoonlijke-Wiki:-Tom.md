@@ -26,6 +26,12 @@ Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik h
 Ik ben naar Berry geweest met een vraag over de API. Vervolgens zijn we 45 min bezig geweest met het zoeken naar een oplossing.
 We hebben 2 oplossingen gevonden, eentje is een omweg, dus deze gebruiken we niet.<br>
 Achteraf beter naar het voorbeeld kijken -x Berry.</p>
+<img width="825" alt="Screenshot 2024-04-07 at 21 13 33" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/db880079-361f-4add-8416-e0d89d3a2fd4"> 
+<br>
+Hier kreeg ik dus het volgende resultaat mee op de pagina!
+<br>
+<img width="1792" alt="Screenshot 2024-04-07 at 21 16 02" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/cdb274da-c2b9-424f-8e00-59e6058668a4">
+
 </li>
 
 <li>
@@ -72,13 +78,7 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 <li>
 <h4>Evalueren</h4>
 <p>Het ging al een stuk beter, ipv dat Chris alles voorkauwde, liet hij mij zelf gissen en tot een oplossing komen, dit werkte goed.</p>
-</li>
-
-</ul>
-
-<li>
-<h4>[Docent]</h4>
-<p></p>
+<p>Ook heb ik het even met Danny gehad over hoe ik het beste de ID kan opvragen, hij gaf als antwoord dat ik het in de mediaquery moest meegeven. Hierdoor heb ik een gedeelte opnoieuw moeten coderen, maar het is nu een stuk makkelijker!</p>
 </li>
 
 </ul>
@@ -93,22 +93,31 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 <details>
 <summary>week 6 (18-22 Maart)</summary>
 
-<h3>CMD Competenties</h3>
+<h3>Koppelen profiel en database</h3>
 <ul>
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) Api. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs.</p>
+<p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) Api. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs. Dit heb ik gedaan door mij wat verder te verdiepen in de API, zo kan ik alle trending films/series acteurs binnen halen.</p>
+<img width="500" alt="Screenshot 2024-04-07 at 21 36 45" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/de04dbff-31f6-43a9-9866-966af7298d05">
+
+
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>De gebruiker wilt graag alle gelikede films, series en acteurs zien. Dit kan ik doen door de Arrays op te roepen uit onze eigen database en voor elk item een list item te renderen.</p>
+
+
+<img width="500" alt="Screenshot 2024-04-07 at 21 31 25" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/700fec21-4def-4cfc-ae02-25d626b5b98b">
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p>Samen met Chris heb ik een functie gemaakt dat met de huidige acteur opgeslagen wordt in onze database. Deze kan ik nu vervolgens loggen op de profiel pagina.</p>
+<p>Samen met Chris heb ik een functie gemaakt dat met de huidige acteur opgeslagen wordt in onze database. Deze kan ik nu vervolgens loggen op de profiel pagina.
+Alleen gaat het profiel pagina nu kapot als de array leeg is. 
+
+</p>
 </li>
 
 <li>
