@@ -195,14 +195,17 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 <li>
 <h4>Oriënteren en Begrijpen</h4>
 <p>Doordat ik het hele fetchen van de API nu een stuk beter begrijp ben ik er achter gekomen dat je wel degelijk trailer en cast members kan fetchen! Beetje laat!! Maar beter laat dan nooit toch?!
-
-Door de cast lijst binnen te halen
 </p>
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>
+Door de cast lijst binnen te halen kan ik deze bij de films inladen en ook nog filteren op de positie die ze hebben. Hierdoor kan ik ook de Regisseur eruit halen!
+<br>
+Voor de Trailer krijg ik een key van allemaal losse cijfers en letters. Deze kan ik achter een youtube link plakken en dan krijg ik de bijbehorende trailer.
+
+</p>
 </li>
 
 <li>
