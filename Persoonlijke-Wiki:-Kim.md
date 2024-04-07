@@ -41,7 +41,7 @@ Hoe het proces is verlopen:
 
 Samen met mijn groepje zijn we onze ideeën gaan opschrijven.
 <img width="395" alt="Scherm­afbeelding 2024-03-22 om 10 32 59" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/400a5b72-9f0b-479f-8160-30f7c2601305">
-<img width="5045" alt="Scherm­afbeelding 2024-04-07 om 09 08 03" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/a9a55a73-2248-4e6d-9a10-78ecac6a0dec">
+<img width="545" alt="Scherm­afbeelding 2024-04-07 om 09 08 03" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/a9a55a73-2248-4e6d-9a10-78ecac6a0dec">
 
 
 <img width="394" alt="Scherm­afbeelding 2024-03-22 om 10 33 31" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0d8b0f6f-047f-4a5b-b42b-a9b308dd6be5">
