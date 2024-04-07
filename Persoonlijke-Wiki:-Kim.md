@@ -124,6 +124,8 @@ feedback ontvangen
 * <p> Is het handiger om eerst de content erin te zetten en dan de styling te doen? Of meteen de code te stylen met css?</p>
 * <p> Ik zou het fijn vinden als iemand mijn code zou bekijken na het schrijven, zodat ik bewuster wordt van hoe ik misschien mijn code efficiënter kan schrijven.</p>
 
+<img width="505" alt="Scherm­afbeelding 2024-04-07 om 09 35 22" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/b4f3e344-be94-45c1-8d69-cc13f63f70da">
+
 
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
@@ -155,6 +157,13 @@ feedback ontvangen
 
 ### Week 7
 <details>
+<p> Deze week heb ik gewerkt aan mijn tweede page, namelijk; De account page
+Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
+1. Ik ben eerst de lo-fi schetsen gaan bekijken en daar al wat elementen in te herkennen, een soort break-down
+2. Ik ben toen de Html code gaan schrijven
+3. De algemene css code alleen deze stap heeft mij uiteindelijk veel tijd gekost omdat ik de plaatsing van de sections niet helemaal kreeg zoals ik ze wilde </p>
+
+
 </details>
 
 ### Week 8 
