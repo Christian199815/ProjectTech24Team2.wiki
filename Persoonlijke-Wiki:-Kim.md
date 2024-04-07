@@ -141,6 +141,16 @@ feedback ontvangen
 <li> Ik heb ook gewerkt aan de Sign up page. Ik ben er bijna klaar mee zodat ik verder kan gaan werken aan mijn andere taken. </li>
 </ul>
 
+<img width="608" alt="Scherm­afbeelding 2024-04-04 om 12 33 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/b9195b2a-c45c-4952-85c7-81fe8343a4e3">
+
+<p> De Sign-up page koste mij in het begin wat moeite aangezien David al een lijst had gemaakt met styling waardoor ik de sign up op basis van zijn design moest doen. Toen kwamen de problemen met het ophalen van zijn code. Dit heeft veel tijd gekost, omdat er iets fout ging bij mij in de DEV. Uiteindelijk was dit allemaal opgelost en heb ik de sign up page afgemaakt. 
+<img width="418" alt="Scherm­afbeelding 2024-04-07 om 09 30 17" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/faa56515-fec4-4ace-9a78-1067441eabc4">
+
+**Wat heb ik geleerd:**
+* Ik heb eerst David zijn code moeten lezen en begrijpen voordat ik verder kon met de styling van de Sign up
+* Ik heb geleerd over custom properties in CSS
+* Ik heb geleerd over een form opstellen
+
 </details>
 
 ### Week 7
