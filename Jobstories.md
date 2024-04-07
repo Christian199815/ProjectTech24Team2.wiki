@@ -11,9 +11,9 @@
 
 * _Wanneer ik_ een film zie op de webpagina, wil ik meer informatie te zien krijgen als ik erop klik, zodat ik meer inzicht krijg of ik deze moet gaan toevoegen aan mijn favorieten. 
 
-*_ Wanneer ik _ niet verder kan op de webpagina door welke omstandigheid dan ook, wil ik feedback ontvangen, zodat ik weet wat ik kan doen om het op te lossen en/of wat de situatie is.
+* _Wanneer ik_ niet verder kan op de webpagina door welke omstandigheid dan ook, wil ik feedback ontvangen, zodat ik weet wat ik kan doen om het op te lossen en/of wat de situatie is.
 
-* _Wanneer ik _ iemand vind waarmee ik wil connecten/verbinden, wil ik een vriendschapverzoek kunnen sturen, zodat die persoon mij kan accepteren. 
+* _Wanneer ik_ iemand vind waarmee ik wil connecten/verbinden, wil ik een vriendschapverzoek kunnen sturen, zodat die persoon mij kan accepteren. 
 
 * _Wanneer ik_ een favoriete film/acteur of regisseur heb, wil ik hier met andere mensen over kunnen praten, zodat ik mij kan verbinden met andere mensen met dezelfde interesses.
 
