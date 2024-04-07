@@ -105,7 +105,7 @@
 
 <li>
 <h4>Evalueren</h4>
-<p>Het eerste idee dat we </p>
+<p>Het eerste idee dat we hadden is aanzienlijk lastiger te bouwen dan het idee wat we nu gekozen hebben, dus ben heel blij dat we deze evaluatie hebben gedaan.</p>
 </li>
 
 </ul>
@@ -116,8 +116,8 @@
 <ul>
 
 <li>
-<h4>Berry</h4>
-<p></p>
+<h4>CRUD</h4>
+<p>Ik heb deze week veel lopen zoeken, maar van CRUD snapte ik eerst nog helemaal niks, nu gelukkig wel</p>
 </li>
 
 </ul>
@@ -265,22 +265,22 @@
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p>Deze week geen nieuwe informatie gekregen voor de backend, maar wel zelf opzoek gegaan naar nieuwe informatie</p>
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>Niet toegepast</p>
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>Ik ben met de detail pagina's aan de slag gegaan, nadat ik hier de nieuwe html in ejs heb omgebouwd</p>
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p> </p>
+<p>Geen grote Evaluatie slagen</p>
 </li>
 
 </ul>
@@ -289,8 +289,7 @@
 <ul>
 
 <li>
-<h4>Afbeeldingen toevoegen</h4>
-<p></p>
+<p>Geen directe hulp gevraagd</p>
 </li>
 
 </ul>
@@ -306,32 +305,22 @@
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p>Ik ben opzoek gegaan naar het bouwen van berichten, posts. Ik ben er achter gekomen dat ik met mongoDB van buitenaf nieuwe collecties aan kan maken wat mijn doel van de posts pagina een heel stuk zuiniger maakt.</p>
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>Ik ben zelf niet heel erg met concepten aan de slag gegaan deze week</p>
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>Ik heb de posts aan de praat gekregen en daarnaast zijn we als team halverwege deze week begonnen met het samenvoegen van alle modules tot de website die het nu geworden is.</p>
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p></p>
-</li>
-
-</ul>
-
-<h3>Hulp</h3>
-<ul>
-
-<li>
-<h4>Afbeeldingen toevoegen</h4>
-<p></p>
+<p>De website is heel mooi geworden en beschikt over veel verschillende functionaliteiten, ik ben trots</p>
 </li>
 
 </ul>
