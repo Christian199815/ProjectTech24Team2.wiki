@@ -157,12 +157,12 @@ feedback ontvangen
 
 ### Week 7
 <details>
-<p> Deze week heb ik gewerkt aan mijn tweede page, namelijk; De account page
+<p> Deze week heb ik gewerkt aan mijn tweede page, namelijk; De account page</p>
 Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
-1. Ik ben eerst de lo-fi schetsen gaan bekijken en daar al wat elementen in te herkennen, een soort break-down
-2. Ik ben toen de Html code gaan schrijven
-3. De algemene css code alleen deze stap heeft mij uiteindelijk veel tijd gekost omdat ik de plaatsing van de sections niet helemaal kreeg zoals ik ze wilde </p>
-
+<p>
+* 1. Ik ben eerst de lo-fi schetsen gaan bekijken en daar al wat elementen in te herkennen, een soort break-down
+* 2. Ik ben toen de Html code gaan schrijven
+* 3. De algemene css code alleen deze stap heeft mij uiteindelijk veel tijd gekost omdat ik de plaatsing van de sections niet helemaal kreeg zoals ik ze wilde </p>
 
 </details>
 
