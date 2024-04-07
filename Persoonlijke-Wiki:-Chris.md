@@ -1,5 +1,133 @@
 <details open>
-<summary>Week 4</summary>
+<summary>Week 1 (12-16 Februari)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p>Begonnen met orienteren waar wij als team een interesse in hebben om een matching website voor te gaan maken</p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p>Het concept om een website voor programmeurs te maken voor wanneer zij problemen hebben, hier matchen we guru's met padawan's</p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p>Deze week nog niet begonnen met prototypen</p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p>Deze week nog niet geëvalueerd op het werk</p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<p>Geen hulp gevraagd</p>
+</li>
+
+</ul>
+
+</details>
+<hr>
+
+<details>
+<summary>Week 2 (19-23 Februari)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p>Kennis gehad van nieuwe backend methodes</p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p>Geen concept veranderingen</p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p>Mee gedaan met de lesstof, maar niet verder gewerkt aan eigen prototypes</p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p>Geen evaluaties uitgevoerd</p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<p>Geen directe hulp gevraagd</p>
+</li>
+
+</ul>
+
+</details>
+<hr>
+
+<details>
+<summary>Week 3 (26 Februari - 1 Maart)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p>Nieuwe backend en frontend methodes geleerd om een begin te kunnen gaan maken aan de login module</p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p>Besloten om het concept van een programmeurs website om te gooien, na een brainstorm sessie is hieruit gekomen dat we een website gaan bouwen omtrent het thema films</p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p>De login module heeft enige struggles, maar zit nog goed in de prototype fase dus wacht nog met extra hulp vragen</p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p>Het eerste idee dat we </p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>Berry</h4>
+<p></p>
+</li>
+
+</ul>
+
+</details>
+<hr>
+
+
+<details>
+<summary>Week 4 (4-8 Maart)</summary>
 
 <h3>CMD Competenties</h3>
 <ul>
@@ -42,7 +170,7 @@
 <hr>
 
 <details>
- <summary>Week 5</summary>
+ <summary>Week 5 (11-15 Maart)</summary>
 
 <h3>CMD Competenties</h3>
 <ul>
@@ -89,7 +217,7 @@
 <hr>
 
 <details>
-<summary>Week 6</summary>
+<summary>Week 6 (18-22 Maart)</summary>
 
 <h3>CMD Competenties</h3>
 <ul>
@@ -122,6 +250,88 @@
 <li>
 <h4>Afbeeldingen toevoegen</h4>
 <p>Vorige week is de package van Multer voorbij gekomen. Maar deze week ben ik samen met Berry gaan kijken hoe deze package werkt en wat we nodig hebben om deze package zo goed mogelijk aan de praat te kunnen krijgen. Het was in het begin een beetje een struggle, van delen die wel of niet aangezet moesten worden. Maar ben er nog steeds niet uitgekomen. De hulp van Berry kon niet baaten, nu kijken of Danny het mogelijk weet.</p>
+</li>
+
+</ul>
+
+
+</details>
+<hr>
+<details>
+<summary>Week 7 (25-28 Maart</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p> </p>
+</li>
+
+</ul>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>Afbeeldingen toevoegen</h4>
+<p></p>
+</li>
+
+</ul>
+
+
+</details>
+<hr>
+<details>
+<summary>Week 8 (2-5 April)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p></p>
+</li>
+
+</ul>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>Afbeeldingen toevoegen</h4>
+<p></p>
 </li>
 
 </ul>
