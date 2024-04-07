@@ -192,6 +192,8 @@ Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
 
 <p> De informatie die bij de personen staan, heb ik nog meerdere keren aangepast op basis van feedback ontvangen uit mijn groepje. 
 
+<img width="1128" alt="Scherm­afbeelding 2024-04-02 om 14 54 21" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/116ddb46-e867-4695-baa2-250d929b7f14">
+
 
 <img width="1206" alt="Scherm­afbeelding 2024-04-05 om 14 17 31" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/7d15edd3-861b-45e6-8c28-2d1112805e95">
 <p> Hier zie je de account page als je items in je favorieten hebt gezet en het in de account page wordt geladen. De ruimte tussen de elementen kloppen niet dus dit heb ik allemaal aan lopen passen met gap. Ook heb ik de titels verwijderd boven de movies, want dit stond niet mooi en sommige titels waren echt heel lang. </p>
@@ -201,7 +203,26 @@ Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
 ### Week 9 
 <details>
 <p>De laatste week is aangebroken en in deze week heb ik veel geleerd over het samenvoegen van front-end met back-end</p>
+<p> Ik heb de account page afgemaakt en daar een ejs bestand van gemaakt. De jongens hebben daarin hun code gezet, maar doordat zij dit hebben gedaan, zijn sommige items kapot gegaan. Dit heb ik later allemaal moeten aanpassen en checken of alles klopte. 
+
+<img width="1092" alt="Scherm­afbeelding 2024-04-07 om 09 51 40" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/cc040b04-0b55-4611-b514-e6d9c3327c44">
+
+<p> Ik vind het wel heel cool om te zien hoe al het werk van iedereen samen komt. Ook heb ik erg veel geluk gehad met mijn groepje. Het was gezellig en leuk, maar ook leerzaam. Ik heb veel geleerd van hun en ik vond het erg leuk om met hun samen te werken. Maar het project is nog niet klaar. </p>
+
+<p>In de laatste week heb ik besloten dat ik de error page wilde maken. Chris had het idee om een clap bord te gebruiken die wordt gebruikt om films te regisseren. Ik ben online gaan zoeken naar tutorials voor het maken van zo'n bord maar dat was er niet. Totdat ik een codepen vond van iemand die dat had gemaakt. Ik heb eerst de code bekeken en toen in chat GPT gezet aangezien de code geschreven was op een andere manier wat niet wordt geaccepteerd door visual studio code. Chat GPT heeft deze code om mijn verzoek herschreven en versimpelt waardoor de code nu wel werkte. </p>
+
+<p> Daarnaast wilde ik een button toevoegen die de pagina ging refreshen & de animatie van de clip bord opnieuw ging activeren. Omdat het zo kort dag was, is dit mij niet meer gelukt. Chris heeft uiteindelijk de button verandert en de gelinkt naar de home page als betere optie. </p>
+
+![Movie_clapperboard svg](https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/7995872b-a3fc-4ce6-8103-7cd9386e5efc)
+
+<img width="1720" alt="Scherm­afbeelding 2024-04-04 om 11 53 53" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/9308083d-caf9-4807-869f-034b599e52d9">
+
+<img width="510" alt="Scherm­afbeelding 2024-04-06 om 18 45 09" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/03ac99f0-0a3c-4452-a9e6-280f77ac0373">
+
+<img width="1501" alt="Scherm­afbeelding 2024-04-04 om 13 24 02" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/e8ef1eb8-3ae2-40a2-b458-cfabe35cd5eb">
+
+
+
+
 </details>
-
-
 
