@@ -3,6 +3,7 @@
 <h5>Home pagina</h5>
 <ul>
 <li>De gebruiker wilt de populaire series, films en acteurs van het moment kunnen zien.</li>
+<li>De gebruiker wilt de series,films en acteurs kunnen like.</li>
 <li>De gebruiker wilt de series, films en acteurs vanaf de homepagina kunnen toevoegen aan zijn/haar favorieten.</li>
 <li>De gebruikt wilt de hoogste gerankte films zien met wat extra informatie over de film.</li>
 </ul>
