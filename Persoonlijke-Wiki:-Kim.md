@@ -54,13 +54,23 @@ In Trello hebben wij onze pages verdeeld.
 Dit zijn mijn uitgewerkte schermen:
 
 <img width="453" alt="Scherm­afbeelding 2024-03-22 om 10 43 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/0df87f22-a8da-4e98-b5b4-e56892f8600d">
+
 <img width="454" alt="Scherm­afbeelding 2024-03-22 om 10 43 32" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5710de8b-cd81-4ceb-b62b-80493da7b3e0">
 
-<img width="439" alt="Scherm­afbeelding 2024-03-22 om 10 43 42" src="https://github.com/Christian199815/ProjectTe
-<img width="578" alt="Scherm­afbeelding 2024-03-22 om 10 43 52" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c33a9415-479f-4e0a-b063-3358ce2b75eb">
-ch24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
+<img width="439" alt="Scherm­afbeelding 2024-03-22 om 10 43 42" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/30424ae5-75c9-493b-b3e4-9904f653650a">
 
-Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. `samen ontwerpen`
+<img width="578" alt="Scherm­afbeelding 2024-03-22 om 10 43 52" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/c33a9415-479f-4e0a-b063-3358ce2b75eb">
+
+
+Uiteindelijk hebben wij in week 4 wel wat aanpassingen gemaakt aan de ontwerpen aangezien sommige content niet op kon worden gevraagd uit een andere server met data over films, waardoor wij of items hebben weggelaten of hebben toegevoegd met andere content. 
+``Samen ontwerpen``
+Ook zijn er uiteindelijk wat wisselingen geweest tussen pagina's : 
+Ik heb in totaal 3 pagina's gemaakt
+1. account page
+2. error page
+3. sign up page 
+
+Ik had alle html code geschreven van overview page alleen deze heeft David uiteindelijk overschreven en afgemaakt. 
 </details>
 
 ### Week 4 
