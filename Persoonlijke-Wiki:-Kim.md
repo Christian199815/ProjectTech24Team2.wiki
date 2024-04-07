@@ -166,6 +166,19 @@ Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
 
 <img width="511" alt="Scherm­afbeelding 2024-04-07 om 09 37 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/da748fd5-70cb-48e2-ba15-5931d1fe22e4">
 
+<img width="544" alt="Scherm­afbeelding 2024-04-07 om 09 38 28" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/794eb8c5-92eb-4a51-bd7e-d96a464cd3a4">
+
+**<p>Ik liep uiteindelijk vast met de plaatsing van de elementen, dus heb ik om hulp gevraagd van David </p>**
+<p>David is zeker een goed teamlid voor mij geweest dit project. Hij is behulpzaam, wilt graag helpen en hij is zeker ook slim dus hij heeft altijd wel een oplossing. We zijn samen naar de code gaan kijken en toen kwamen we erachter dat mijn code niet overal klopte. Dit zijn wij samen gaan aanpassen in de les. </p>
+
+
+<img width="661" alt="Scherm­afbeelding 2024-04-07 om 09 41 30" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/f1925d93-f8dc-45aa-a992-b8904ae5d709">
+
+<p> David stopt veel styling dingen eerst in een codepen, werkt deze heel simpel uit en past deze code dan toe in de page zodat alles overzichtelijker is. David heeft mij alleen geholpen de plaatsing van de blocks. De verdere geschreven code is allemaal door mij gedaan. Het gedeelte dat wij samen hebben gedaan, begrijp ik helemaal en ik dacht dat ik het ook zo had geschreven maar ik had geen width ingesteld waardoor de elementen gingen verschuiven... dommmmm </p> 
+
+
+
+
 
 </details>
 
