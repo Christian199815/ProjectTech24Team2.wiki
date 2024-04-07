@@ -2,7 +2,7 @@
 
 <details>
  <summary>Week 4 (4-8 Maart)</summary>
-<h2>Product (wat heb je onderzocht)</h2>
+<h2>API</h2>
 
 <ul>
 
@@ -15,7 +15,9 @@ Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik h
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p>Door de Api kan ik nu de gegevens weergeven van de films op de pagina. Zo kan ik nu het plaatjee, naam en de omschrijving van een acteur laten zien in de EJS.</p>
+<p>Door de Api kan ik nu de gegevens weergeven van de films op de pagina. Zo kan ik nu het plaatjee, naam en de omschrijving van een acteur laten zien in de EJS.
+<img width="432" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/ddd3748c-3c34-437d-af3a-c9acb04b2a2d">
+</p>
 </li>
 
 <li>
@@ -41,7 +43,7 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 
 <details>
  <summary>Week 5 (11-15 Maart)</summary>
-<h2>Product (wat heb je onderzocht)</h2>
+<h2>Toevoegen van ID naar eigen database</h2>
 
 <ul>
 
@@ -51,14 +53,15 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 vervolgens zijn wij(chris en ik) bezig geweest met het koppelen van de acteurs aan de profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel. Dit doen we met een like en dislike button 
 <br>
 <img width="106" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/2891d5a6-9e77-4f82-8e1f-fb3b50657750">
+Deze forms versturen wij door een POST te sturen met het ID van de acteur naar een Array in onze database.
+
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
-
-
-
+<p>Vanuit onze requirements hebben we dat De gebruiker een acteur wilt like en dislike zodat hij deze ziet op zijn profiel. Het werkt nu goed met de twee buttons, maar het zou mooier en makkelijker zijn als dit 1 knop is. Hierom heb ik het knopje zo gemaakt dat het met 1 POST we wordt gecontroleerd of het ID er in staat of niet. Als het er in staat, wordt het verwijderd, en als het er niet in staat wordt het toegevoegd.
+Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetzelfde, alleen wat andere variabelen en andere keys.
+</p>
 </li>
 
 <li>
