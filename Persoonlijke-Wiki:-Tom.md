@@ -1,7 +1,7 @@
 
 
 <details>
- <summary>Week 4 (4-8 maart)</summary>
+ <summary>Week 4 (4-8 Maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
 <ul>
@@ -46,7 +46,7 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 
 
 <details>
- <summary>Week 5 (11-15 maart)</summary>
+ <summary>Week 5 (11-15 Maart)</summary>
 <h2>Product (wat heb je onderzocht)</h2>
 
 <ul>
@@ -89,7 +89,7 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 
 
 <details>
-<summary>week 6 (18-22 maart)</summary>
+<summary>week 6 (18-22 Maart)</summary>
 
 <h3>CMD Competenties</h3>
 <ul>
@@ -132,7 +132,7 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 
 
 <details>
-<summary>week 7 (25-28 maart)</summary>
+<summary>week 7 (25-28 Maart)</summary>
 
 <h3>CMD Competenties</h3>
 <ul>
@@ -151,6 +151,48 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 <h4>Prototypen en Uitwerken</h4>
 <p>Deze week ben ik aan de slag gegaan met nog een sectie toevoegen. Ook heb ik de series toegevoegd en een zoek knop die in de database van TMDB gaat zoeken. Hier ben ik best blij mee, want hier heeft een hoop tijd in gezeten en het werkt eindelijk!<br>
 Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een naam of een titel verkeerd invult, dat hij gaat zoeken op dingen die er op lijken.</p>
+</li>
+
+<li>
+<h4>Evalueren</h4>
+<p></p>
+</li>
+
+</ul>
+
+<hr>
+
+<h3>Hulp</h3>
+<ul>
+
+<li>
+<h4>[Docent]</h4>
+<p></p>
+</li>
+
+</ul>
+
+</details>
+
+<details>
+<summary>week 8 (2-5 April)</summary>
+
+<h3>CMD Competenties</h3>
+<ul>
+
+<li>
+<h4>Oriënteren en Begrijpen</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Verbeelden en Conceptualiseren</h4>
+<p></p>
+</li>
+
+<li>
+<h4>Prototypen en Uitwerken</h4>
+<p></p>
 </li>
 
 <li>
