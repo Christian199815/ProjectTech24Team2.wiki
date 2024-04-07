@@ -9,5 +9,5 @@
 
 <hr>
 - De andere database is de Threads database <br>
-<a href="">Ga naar de Threads pagina</a>
+<a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Threads">Ga naar de Threads pagina</a>
 
