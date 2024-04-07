@@ -16,6 +16,7 @@ Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik h
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
 <p>Door de Api kan ik nu de gegevens weergeven van de films op de pagina. Zo kan ik nu het plaatjee, naam en de omschrijving van een acteur laten zien in de EJS.
+<br>
 <img width="432" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/ddd3748c-3c34-437d-af3a-c9acb04b2a2d">
 </p>
 </li>
@@ -98,7 +99,7 @@ Nu dit werkt moet ik dit ook gaan doen voor films en series. Het is vrijwel hetz
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) Api. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs. Dit heb ik gedaan door mij wat verder te verdiepen in de API, zo kan ik alle trending films/series acteurs binnen halen.</p>
+<p>Ik ben dezeweek bezig geweest met het koppelen van onze database en de TMDB(The Movie Database) API. Momenteel heb ik werkend dat we een trending page hebben met recente films en trending acteurs. Dit heb ik gedaan door mij wat verder te verdiepen in de API, zo kan ik alle trending films/series acteurs binnen halen.</p>
 <img width="400" alt="Screenshot 2024-04-07 at 21 36 45" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/de04dbff-31f6-43a9-9866-966af7298d05">
 
 
@@ -145,7 +146,7 @@ Het werkt! ik heb inderdaad gekeken bij de eerste like of er een array is of nie
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p> </p>
 </li>
 
 <li>
@@ -176,7 +177,8 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p></p>
+<p>Doordat ik het hele fetche van de API nu een stuk beter begrijp ben ik er achter gekomen dat je wel degelijk 
+</p>
 </li>
 
 <li>
