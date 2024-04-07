@@ -90,6 +90,8 @@ Ik had alle html code geschreven van overview page alleen deze heeft David uitei
 
 <img width="500" alt="Scherm­afbeelding 2024-04-04 om 12 34 19" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/5cb2b352-5e48-461a-9949-f12fbf12b0f5">
 
+
+
 </details>
 
 ### week 5
@@ -103,7 +105,7 @@ competentie Oriënteren en begrijpen
 <p>Deze w
 <img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/70b00162-9f10-467f-8b93-d89a9305a0a8">
 eek heb ik geëxperimenteerd met het maken van de schermen, code schrijven, werken met dev-Kim in de Github repository.
-Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegeven. Er wordt geluisterd naar mijn vragen, mijn inbrengen in ideeën.</p>
+Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegeven. Er wordt geluisterd naar mijn vragen, mijn inbrengen in ideeën. </p>
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
 </details>
