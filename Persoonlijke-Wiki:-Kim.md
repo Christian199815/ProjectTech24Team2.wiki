@@ -102,35 +102,12 @@ competentie Oriënteren en begrijpen
 <p>Voor ons idee zijn we naar inspiratie gaan zoeken en hebben we moodboard gemaakt. </p> 
 <p>David heeft op basis van de moodboard de styling verwerkt en een Hi-fi scherm gemaakt. Op basis van dit scherm gaan wij de andere schermen daar op afstemmen. </p>
 
-<p>Deze w
 <img width="1272" alt="Scherm­afbeelding 2024-03-22 om 10 14 20" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/70b00162-9f10-467f-8b93-d89a9305a0a8">
 eek heb ik geëxperimenteerd met het maken van de schermen, code schrijven, werken met dev-Kim in de Github repository.
 Ik ben erg tevreden over de samenwerking in het team. Er wordt goed uitleg gegeven. Er wordt geluisterd naar mijn vragen, mijn inbrengen in ideeën. </p>
 
 * <p>David heeft mij vandaag geholpen met het werkende maken van mijn Dev-Kim. Ik was in het mapje Project-tech aan het werken, waardoor ik niet op de hoogte was van dat ik niet in de dev zat te werken. Ik weet nu hoe ik mijn code moet updaten en fetchen.</p>
-</details>
 
-### Week 6
-<details>
-<p> Aangezien ik vorige week vast liep met het werken in de devs en het ophalen van de juiste code. Ben ik deze week begonnen met de html van de Sign up page. Ook heb ik al wat gewerkt aan de css styling. 
-</details>
-
-### Week 7
-<details>
-</details>
-
-### Week 8 
-<details>
-<p> In deze week heb ik de error page gemaakt en de account page afgemaakt van styling voordat deze pagina's naar de dev zijn gepushed. </p>
-</details>
-
-### Week 9 
-<details>
-<p>De laatste week is aangebroken en in deze week heb ik veel geleerd over het samenvoegen van front-end met back-end</p>
-</details>
-
-### week 5
-<details>
 * <p>moodboards</p>
 * <p>Figma lo-fi & hi-fi</p>
 <img width="661" alt="Scherm­afbeelding 2024-03-08 om 12 01 10" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/72e9f5c1-4f2b-4a73-9d90-271b4bdfb40f">
@@ -150,16 +127,35 @@ feedback ontvangen
 
 <hr>
 <a href="https://github.com/Christian199815/ProjectTech24Team2/wiki/Feedback-Overview">Naar feedback overview</a>
-
 </details>
 
-### week 6 
+
+### Week 6
 <details>
+<p> Aangezien ik vorige week vast liep met het werken in de devs en het ophalen van de juiste code. Ben ik deze week begonnen met de html van de Sign up page. Ook heb ik al wat gewerkt aan de css styling. 
+
 <p>In deze week heb ik met mijn groepje de feedback verwerkt.</p>
 <ul>
 <li> Onze persoonlijke devs gemerched</li>
 <li> Nieuwe branches aanmaken </li>
 <li> Ik heb ook gewerkt aan de Sign up page. Ik ben er bijna klaar mee zodat ik verder kan gaan werken aan mijn andere taken. </li>
 </ul>
+
 </details>
+
+### Week 7
+<details>
+</details>
+
+### Week 8 
+<details>
+<p> In deze week heb ik de error page gemaakt en de account page afgemaakt van styling voordat deze pagina's naar de dev zijn gepushed. </p>
+</details>
+
+### Week 9 
+<details>
+<p>De laatste week is aangebroken en in deze week heb ik veel geleerd over het samenvoegen van front-end met back-end</p>
+</details>
+
+
 
