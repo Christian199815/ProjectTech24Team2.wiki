@@ -164,6 +164,9 @@ Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
 * 2. Ik ben toen de Html code gaan schrijven
 * 3. De algemene css code alleen deze stap heeft mij uiteindelijk veel tijd gekost omdat ik de plaatsing van de sections niet helemaal kreeg zoals ik ze wilde </p>
 
+<img width="511" alt="Scherm­afbeelding 2024-04-07 om 09 37 15" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/da748fd5-70cb-48e2-ba15-5931d1fe22e4">
+
+
 </details>
 
 ### Week 8 
