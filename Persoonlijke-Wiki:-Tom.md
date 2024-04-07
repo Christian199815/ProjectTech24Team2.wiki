@@ -201,21 +201,27 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
 <p>
-Door de cast lijst binnen te halen kan ik deze bij de films inladen en ook nog filteren op de positie die ze hebben. Hierdoor kan ik ook de Regisseur eruit halen!
+Dit is voor de gebruiker toch wel belangrijk en hebben we besloten dit toch nog in te bouwen. Eerst wilde we gewoon een knopje met die je doorlinkt naar youtube, maar vaak vinden gebruikers dan niet fijn en willen ze op de pagina blijven. Daarom hebben we gekozen om de trailers op de pagina zelf te embedden.
 <br>
-Voor de Trailer krijg ik een key van allemaal losse cijfers en letters. Deze kan ik achter een youtube link plakken en dan krijg ik de bijbehorende trailer.
+<img width="500" alt="Screenshot 2024-04-07 at 22 48 36" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/e2cc48f5-bb0f-4d29-98ce-5fe7a064450e">
+(trailer is rechts onderin)
 
 </p>
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p></p>
+<p>
+Door de cast lijst binnen te halen kan ik deze bij de films inladen en ook nog filteren op de positie die ze hebben. Hierdoor kan ik ook de Regisseur eruit halen!
+<br>
+Voor de Trailer krijg ik een key van allemaal losse cijfers en letters. Deze kan ik achter een youtube link plakken en dan krijg ik de bijbehorende trailer.
+<img width="300" alt="Screenshot 2024-04-07 at 22 46 26" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/a1662c3d-3101-4433-ba4c-750153589bb6">
+</p>
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p></p>
+<p>We hebben door elkaar nog feedback te geven en nog kritisch naar de website te kijken elkaar kunnen helpen en de puntjes op de i te zetten. </p>
 </li>
 
 </ul>
