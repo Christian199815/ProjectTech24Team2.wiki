@@ -15,12 +15,13 @@ Ook heb ik gekeken naar de link tussen de node server en de MongoDB server. Ik h
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>Door de Api kan ik nu de gegevens weergeven van de films op de pagina. Zo kan ik nu het plaatjee, naam en de omschrijving van een acteur laten zien in de EJS.</p>
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
 <p>janken :')<br>
+Ik ben naar Berry geweest met een vraag over de API. Vervolgens zijn we 45 min bezig geweest met het zoeken naar een oplossing.
 We hebben 2 oplossingen gevonden, eentje is een omweg, dus deze gebruiken we niet.<br>
 Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 </li>
@@ -28,13 +29,6 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 <li>
 <h4>Evalueren</h4>
 <p></p>
-</li>
-
-</ul>
-
-<li>
-<h4>[Docent]</h4>
-<p>Ik heb Chris en berry gevraagd met het helpen van de code voor de API van TMDB.</p>
 </li>
 
 </ul>
@@ -54,12 +48,17 @@ Achteraf beter naar het voorbeeld kijken -x Berry.</p>
 <li>
 <h4>Oriënteren en Begrijpen</h4>
 <p>Chris heeft mij donderdag een workshop basis express/GRUD gegeven. Ik vond dit nog heel lastig, maar ben heel blij dat hij mij hier mee heeft geholpen, ik denk dat ik nu zelf ook dingen kan maken.</p>
-<vervolgens zijn wij(chris en ik) bezig geweest met het koppelen van de acteurs en fe profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel.
+vervolgens zijn wij(chris en ik) bezig geweest met het koppelen van de acteurs aan de profielen, dus als je een acteur liked, dat dat opgeslagen wordt in je eigen profiel. Dit doen we met een like en dislike button 
+<br>
+<img width="106" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/2891d5a6-9e77-4f82-8e1f-fb3b50657750">
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
 <p></p>
+
+
+
 </li>
 
 <li>
