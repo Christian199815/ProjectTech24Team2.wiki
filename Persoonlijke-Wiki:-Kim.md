@@ -194,7 +194,7 @@ Ik vond het super om dit te maken! Hoe ik te werk ben gegaan:
 
 
 <img width="1206" alt="Scherm­afbeelding 2024-04-05 om 14 17 31" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150820324/7d15edd3-861b-45e6-8c28-2d1112805e95">
-<p> Hier zie je de account page als je items in je favorieten hebt gezet en het in de account page wordt geladen. De ruimte tussen de elementen kloppen niet dus dit heb ik allemaal aan lopen passen met gap. </p>
+<p> Hier zie je de account page als je items in je favorieten hebt gezet en het in de account page wordt geladen. De ruimte tussen de elementen kloppen niet dus dit heb ik allemaal aan lopen passen met gap. Ook heb ik de titels verwijderd boven de movies, want dit stond niet mooi en sommige titels waren echt heel lang. </p>
 
 </details>
 
