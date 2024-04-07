@@ -146,23 +146,40 @@ Het werkt! ik heb inderdaad gekeken bij de eerste like of er een array is of nie
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p> </p>
+<p> Het is leuk en aardig nu, dat ik alle trending films,series en acterus heb, maar ik wil graag ALLE films,series en acteurs kunenn zien. Ik ga verder zoeken in de TMDB API om te kijken of er een search manier is om dit te doen.</p>
 </li>
 
 <li>
 <h4>Verbeelden en Conceptualiseren</h4>
-<p></p>
+<p>Op de TMDB guide heb ik een "multi search" functie gevonden. hier ga ik even mee klooien in Postman.</p>
+<img width="500" alt="Screenshot 2024-04-07 at 22 05 44" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/885e8a1f-5104-4ab5-b3c8-30779c27b665">
+
 </li>
 
 <li>
 <h4>Prototypen en Uitwerken</h4>
-<p>Deze week ben ik aan de slag gegaan met nog een sectie toevoegen. Ook heb ik de series toegevoegd en een zoek knop die in de database van TMDB gaat zoeken. Hier ben ik best blij mee, want hier heeft een hoop tijd in gezeten en het werkt eindelijk!<br>
-Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een naam of een titel verkeerd invult, dat hij gaat zoeken op dingen die er op lijken.</p>
+<p>
+Door met een form de text door te geven in de mediaquery(net als het ID van een film) kan ik een search doen op die input.
+<br>
+<img width="500" alt="Screenshot 2024-04-07 at 22 09 47" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/5c9c8cce-2c49-419e-8648-762e285f2d11">
+<br>
+Hier krijg ik weer een lijst in die ik in een json kan gooien en vervolgens weer omrederen naar de EJS!
+Helaas zit hier wel een hoop troep in, veel lege resultaten. Dit kan vervelend zijn voor de gebruiker en onoverzichtelijk. Deze kan ik er makkelijk uitfilteren door te checken of er een plaatje is of niet.
+</p>
+
+
+<img width="300" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/e1d2b8b0-f657-46df-ae80-dfe7e6383b30"> <p>---- Is toch veel netter! ---></p>
+<img width="300" alt="image" src="https://github.com/Christian199815/ProjectTech24Team2/assets/150897738/92aaf9ef-b8a7-4c82-bae4-51532abbfcc3">
+
+
 </li>
 
 <li>
 <h4>Evalueren</h4>
-<p>---</p>
+<p>
+Deze week ben ik aan de slag gegaan met nog een sectie toevoegen. Ook heb ik de series toegevoegd en een zoek knop die in de database van TMDB gaat zoeken. Hier ben ik best blij mee, want hier heeft een hoop tijd in gezeten en het werkt eindelijk!
+<br>
+Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een naam of een titel verkeerd invult, dat hij gaat zoeken op dingen die er op lijken.</p>
 </li>
 
 </ul>
@@ -177,7 +194,9 @@ Het enige wat ik nog zou willen, ik weet niet of het lukt, maar om als je een na
 
 <li>
 <h4>Oriënteren en Begrijpen</h4>
-<p>Doordat ik het hele fetche van de API nu een stuk beter begrijp ben ik er achter gekomen dat je wel degelijk 
+<p>Doordat ik het hele fetchen van de API nu een stuk beter begrijp ben ik er achter gekomen dat je wel degelijk trailer en cast members kan fetchen! Beetje laat!! Maar beter laat dan nooit toch?!
+
+Door de cast lijst binnen te halen
 </p>
 </li>
 
